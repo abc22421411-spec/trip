@@ -1,0 +1,1482 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="維也納・薩爾茲堡・哈修塔特・庫倫洛夫・布拉格 行程系統">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中歐行程">
+<title>中歐 11 晚 · 2026/12/22 – 2027/1/2</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+
+<script id="TRIP-DATA" type="application/json">
+{
+  "meta": {
+    "title": "中歐冬季 11 晚",
+    "subtitle": "維也納 · 薩爾茲堡 · 哈修塔特 · 庫倫洛夫 · 布拉格",
+    "range": "2026/12/22 – 2027/1/2",
+    "people": 2,
+    "updated": "2026-12-20 · 出發前最終檢查",
+    "fx": { "TWD": 1, "EUR": 35.9, "CZK": 1.51 },
+    "depart": "2026-12-21",
+    "back": "2027-01-03"
+  },
+
+  "flights": [
+    { "leg": "去程", "code": "EK367 / EK127", "from": "TPE 桃園", "to": "VIE 維也納",
+      "dep": "12/21 23:00", "arr": "12/22 12:25", "dur": "20h25m", "via": "杜拜轉機 4h" },
+    { "leg": "回程", "code": "EK140 / EK366", "from": "PRG 布拉格", "to": "TPE 桃園",
+      "dep": "1/2 14:45", "arr": "1/3 15:35", "dur": "17h50m", "via": "杜拜轉機 4h" }
+  ],
+
+  "cities": {
+    "vie": { "name": "維也納", "en": "Vienna", "lat": 48.2000, "lng": 16.3700, "acc": "#E8A33D", "nights": 3 },
+    "szg": { "name": "薩爾茲堡", "en": "Salzburg", "lat": 47.8060, "lng": 13.0440, "acc": "#4FBBA4", "nights": 2 },
+    "hst": { "name": "哈修塔特", "en": "Hallstatt", "lat": 47.5620, "lng": 13.6490, "acc": "#5FAEE0", "nights": 1 },
+    "ckr": { "name": "庫倫洛夫", "en": "Český Krumlov", "lat": 48.8120, "lng": 14.3150, "acc": "#E8836F", "nights": 2 },
+    "prg": { "name": "布拉格", "en": "Prague", "lat": 50.0870, "lng": 14.4180, "acc": "#B588DC", "nights": 3 }
+  },
+
+  "hotels": {
+    "h-vie": { "gid": "ChIJC2RcjtWpbUcR165X6jnJVLk",
+      "city": "vie", "name": "Four Points Flex by Sheraton", "sub": "Agoda · Vienna Hauptbahnhof",
+      "addr": "Favoritenstrasse 52, 1040 Wien", "lat": 48.189344, "lng": 16.372208,
+      "nights": "12/22 – 12/25 · 3 晚", "price": "NT$12,049", "status": "已付款 · 不可退款",
+      "statusKind": "locked", "amt": 12049, "cur": "TWD", "costStatus": "paid", "by": "簡志宇",
+      "notes": ["入住 15:00 / 退房 12:00", "步行 11 分到 Wien Hbf", "步行 9 分到貝維德雷宮", "U1 Südtiroler Platz 步行 4 分"]
+    },
+    "h-szg": { "gid": "ChIJO8PCeniQdkcRhWQrFLUIF40",
+      "city": "szg", "name": "Hotel Salzburg-Hauptbahnhof", "sub": "Booking.com · Genius",
+      "addr": "Südtiroler Platz 13, 5020 Salzburg", "lat": 47.813703, "lng": 13.045119,
+      "nights": "12/25 – 12/27 · 2 晚", "price": "€372.40 · 約 NT$13,911", "status": "12/25 18:00 前免費取消",
+      "statusKind": "free", "amt": 372.40, "cur": "EUR", "costStatus": "pending", "by": "簡志宇",
+      "notes": ["入住 15:00 / 退房 12:00", "免付訂金，現場付款", "車站正對面，步行 1–2 分", "樓下有 EUROSPAR 超市與多家餐廳", "入住時領 Guest Mobility Ticket"]
+    },
+    "h-hst": {
+      "city": "hst", "name": "Hallstatt Lakeside Top 6", "sub": "Booking.com · 附陽台的公寓",
+      "addr": "Lahn 區, 4830 Hallstatt（Plus Code HJ4X+G7）", "lat": 47.556313, "lng": 13.648188,
+      "nights": "12/27 – 12/28 · 1 晚", "price": "€199.39 · 約 NT$7,417", "status": "已付款 · 不可取消",
+      "statusKind": "locked", "amt": 199.39, "cur": "EUR", "costStatus": "paid", "by": "簡志宇",
+      "notes": ["入住 14:00 / 退房 10:00", "距接駁集合點僅 163 m · 步行 2 分", "到 Marktplatz 村中心 683 m · 步行 10 分", "陽台正對湖面，Lahn 區安靜避開團客", "確認碼與 PIN 見信箱"]
+    },
+    "h-ckr": {
+      "city": "ckr", "name": "Old Inn", "sub": "Agoda · 舊城廣場",
+      "addr": "Náměstí Svornosti, Český Krumlov", "lat": 48.8109, "lng": 14.3151,
+      "nights": "12/28 – 12/30 · 2 晚", "price": "€189.50 · 約 NT$7,049", "status": "12/24 23:59 前免費取消",
+      "statusKind": "free", "amt": 189.50, "cur": "EUR", "costStatus": "booked", "by": "簡志宇",
+      "notes": ["入住 15:00 / 退房 11:00", "含早餐", "免費取消至 12/24 23:59（捷克時間，台灣早 7 小時）", "位於舊城廣場，步行可達所有景點"]
+    },
+    "h-prg": {
+      "city": "prg", "name": "Ventana Hotel Prague", "sub": "Agoda · 豪華雙人房 40 m²",
+      "addr": "Celetná 7, Staré Město, Praha 1", "lat": 50.0875, "lng": 14.4233,
+      "nights": "12/30 – 1/2 · 3 晚", "price": "NT$30,194", "status": "已扣款 · 不可退款",
+      "statusKind": "locked", "amt": 30194, "cur": "TWD", "costStatus": "paid", "by": "簡志宇",
+      "notes": ["入住 14:00 / 退房 11:00", "12/6 已自動扣款", "距舊城廣場 0.1 km、查理大橋 12 分", "城市稅 USD 13.86 到店支付", "含超讚早餐"]
+    }
+  },
+
+  "places": {
+    "vie-airport": { "city": "vie", "name": "維也納機場 VIE", "lat": 48.1103, "lng": 16.5697, "hours": "", "verify": false, "kind": "transit" },
+    "vie-hbf":     { "gid": "ChIJUU071tupbUcRyFdx20Nwgqg", "city": "vie", "name": "Wien Hauptbahnhof", "lat": 48.185187, "lng": 16.376597, "hours": "", "verify": false, "kind": "transit" },
+    "vie-steph":   { "gid": "ChIJz-w_Ip8HbUcRWTHc-vNXlxc", "city": "vie", "name": "史蒂芬大教堂", "lat": 48.208411, "lng": 16.373470, "hours": "觀光時段 一–六 9:00–11:30、13:00–16:30 · 週日與假日 13:00–16:30 · 塔樓 9:00–19:00", "verify": false },
+    "vie-graben":  { "city": "vie", "name": "黃金 U 字 · Kärntner Straße／Graben／Kohlmarkt", "lat": 48.2088, "lng": 16.3695, "hours": "商店多數約 10:00–19:00 · 12/24 約 13:00–14:00 關", "verify": false },
+    "vie-spittel": { "gid": "ChIJnYQu7JEHbUcR_ITmoceVQEM", "city": "vie", "name": "Spittelberg 聖誕市集", "lat": 48.2028268, "lng": 16.3557957, "hours": "至 12/23 · 一–五 14:00–21:30 · 六日 11:00–21:30 · 巷弄型手作市集", "verify": false },
+    "vie-kaern":   { "city": "vie", "name": "Kärntner Straße 水晶吊燈街", "lat": 48.2055, "lng": 16.3708, "hours": "戶外 · 全時 · 歌劇院 → 史蒂芬大教堂", "verify": false },
+    "vie-mtp":     { "city": "vie", "name": "瑪麗亞特蕾莎廣場聖誕村", "lat": 48.2047, "lng": 16.3613, "hours": "免費 · 12/24 開到 16:00 · 夾在藝術史與自然史博物館之間", "verify": false },
+    "vie-landtmann": { "city": "vie", "name": "Café Landtmann", "lat": 48.2114, "lng": 16.3613, "hours": "每日 7:30–23:00 · 12/24 時間仍未公布（電話 +43 1 24 100 120）· 不接受訂位、直接去", "verify": true },
+    "vie-amhof":   { "city": "vie", "name": "Am Hof 市集", "lat": 48.2107, "lng": 16.3670, "hours": "至 12/23 · 一–四 11:00–21:00 · 五–日 10:00–21:00", "verify": false },
+    "vie-freyung": { "city": "vie", "name": "Freyung 市集", "lat": 48.2117, "lng": 16.3657, "hours": "至 12/23 · 10:00–21:00", "verify": false },
+    "vie-votiv":   { "city": "vie", "name": "沃地夫教堂 Votivkirche（外觀）", "lat": 48.2155, "lng": 16.3589, "hours": "戶外 · 光雕 Infinity of Light 每天天黑亮燈 · 展到 2027/5 底", "verify": false },
+    "vie-rathaus": { "gid": "ChIJRYC7MAAHbUcR6uvDaFbz9rA", "city": "vie", "name": "市政廳 Christkindlmarkt", "lat": 48.210569, "lng": 16.359929, "hours": "至 12/26 · 10:00–22:00 · 12/24 提早 18:30 收", "verify": false },
+    "vie-schonb":  { "gid": "ChIJv3zAHAmobUcRyYvq5F26aU4", "city": "vie", "name": "熊布朗宮", "lat": 48.185812, "lng": 16.312764, "hours": "冬季 8:30–17:00 · Palace Ticket €42/人（約 75 分）· 時段票，遲到作廢", "verify": false },
+    "vie-hofburg": { "gid": "ChIJ3wYgv5kHbUcRX0LEFIAWhYY", "city": "vie", "name": "霍夫堡 · 茜茜公主博物館", "lat": 48.205657, "lng": 16.364780, "hours": "2026/11/19 改版重開 · 每日 9:00–17:30（末入 16:30）· 12/24–26 為 10:00–16:30", "verify": true },
+    "vie-khm":     { "gid": "ChIJ8XfPY5oHbUcRQbimbLVSYG8", "city": "vie", "name": "藝術史博物館", "lat": 48.203801, "lng": 16.361787, "hours": "10:00–18:00 · 週一休 · 12/24 只到 15:00", "verify": false },
+    "vie-belv":    { "gid": "ChIJpZ4LAn0HbUcRB3aToFL8ZUo", "city": "vie", "name": "貝維德雷宮 · 克林姆〈吻〉", "lat": 48.191475, "lng": 16.380932, "hours": "9:00–18:00 · 12/24 只到 14:00 · 只能持時段票入場，€23/人", "verify": false },
+    "vie-rebhuhn": { "gid": "ChIJAxjV0bsHbUcR5YjfaHB8ia0", "city": "vie", "name": "Gasthaus Rebhuhn", "lat": 48.2186543, "lng": 16.3639629, "hours": "每日 11:00–24:00 · 廚房 11:30–22:30 · 12/24、25、31、1/1 公休 · 主菜約 €16–26", "verify": false },
+    "vie-ribs":    { "gid": "ChIJHR94a54HbUcR9_nuuHrp3Dw", "city": "vie", "name": "Ribs of Vienna", "lat": 48.205777, "lng": 16.375005, "hours": "一–五 12:00–15:00 / 17:00–24:00 · 廚房 22:30 收 · 12/24、25 公休 · 12/23 17:00 已確認（原 12/24 被餐廳改期）", "verify": false },
+    "vie-hundert": { "gid": "ChIJd7QUtBIHbUcRnIE5N35NVIQ", "city": "vie", "name": "百水公寓 Hundertwasserhaus", "lat": 48.207337, "lng": 16.394294, "hours": "住宅，只看外觀 · 街道全時開放", "verify": false },
+    "vie-strauss": { "gid": "ChIJVTinfnYHbUcRYzuAvj58p9g", "city": "vie", "name": "城市公園 · 小約翰史特勞斯金像", "lat": 48.203806, "lng": 16.379152, "hours": "戶外全時開放 · 免費", "verify": false },
+    "vie-kahlen":  { "gid": "ChIJySqKZQAJbUcRFpd7qYshu3I", "city": "vie", "name": "卡倫山觀景台 Kahlenberg", "lat": 48.274486, "lng": 16.336742, "hours": "戶外全時開放 · 38A 公車 · 海拔 484 m", "verify": false, "offmap": true },
+    "vie-15sw":    { "gid": "ChIJ81DveNapbUcRKl_EISdEM7w", "city": "vie", "name": "15 sweet minutes Café", "lat": 48.1874588, "lng": 16.3736451, "hours": "一–五 8:00–16:00 · 六日與假日 8:00–19:00· 早餐約 €12–18/人", "verify": false },
+    "vie-goldegg": { "gid": "ChIJWWvn830HbUcRbrUzChzF55I", "city": "vie", "name": "Café Goldegg", "lat": 48.1896662, "lng": 16.3761635, "hours": "一–五 8:00–20:00 · 六日 9:00 起 · 早餐約 €12–18/人 · 12/24 假日時間待確認", "verify": true },
+    "vie-stroeck": { "gid": "ChIJdy7IMNepbUcRh_57ld0OPJg", "city": "vie", "name": "Ströck 中央車站店", "lat": 48.1846356, "lng": 16.376614, "hours": "每日 5:00–21:00 · 麵包咖啡約 €5–8/人", "verify": false },
+    "vie-schxmas": { "gid": "ChIJO8ETA4SpbUcRMw8FpPMz0pg", "city": "vie", "name": "熊布朗宮聖誕市集", "lat": 48.1853511, "lng": 16.3125517, "hours": "11/6–12/23 每日 10:00–21:00 · 12/24 至 16:00 · 12/25–1/6 至 19:00 · 宮殿正前方廣場", "verify": false },
+    "vie-joseph2": { "gid": "ChIJi6vhDO-pbUcROyQP9t0N01o", "city": "vie", "name": "Joseph II. 熊布朗宮餐廳", "lat": 48.1860189, "lng": 16.3151412, "hours": "冬季每日 11:00–20:30（廚房 11:30–19:30，依去年冬季）· 主菜約 €18–28 · 線上訂位 restaurant-schoenbrunn.at", "verify": false },
+    "vie-nasch":   { "gid": "ChIJUwyiX4QHbUcRvmyFdrjAugU", "city": "vie", "name": "納許市場", "lat": 48.198617, "lng": 16.363649, "hours": "一–五 6:00–21:00 · 六 6:00–18:00 · 週日休 · 12/24 中午 12:00 收攤 · 12/25、12/26、1/1 不開市", "verify": false },
+
+    "szg-hbf":     { "gid": "ChIJT2PH83iQdkcRnEDVqlb-Avs", "city": "szg", "name": "Salzburg Hauptbahnhof", "lat": 47.813027, "lng": 13.045038, "hours": "站內有超市與餐飲", "verify": false, "kind": "transit" },
+    "szg-irodion": { "gid": "ChIJxbFZpGmQdkcRgPY3kVXH_NI", "city": "szg", "name": "Restaurant IRODION（希臘菜）", "lat": 47.7980565, "lng": 13.0303136, "hours": "11:00–15:00 · 17:30–24:00 · 12/26 飯店已代訂確認 · 電話 +43 662 842918 · 價位中等", "verify": false },
+    "szg-crobag": { "gid": "ChIJGe7IXniQdkcRWZGLAfNgMPE", "city": "szg", "name": "Le Crobag 薩爾茲堡車站店", "lat": 47.8130105, "lng": 13.0450369, "hours": "每日 5:00–20:00 · 早餐約 €5–8/人", "verify": false },
+    "szg-zirkel": { "gid": "ChIJv2M4F4qQdkcR5leYz3d_aq0", "city": "szg", "name": "Wirtshaus zum Zirkelwirt", "lat": 47.7980678, "lng": 13.0494439, "hours": "每日 11:30–23:00（廚房至 22:00）· 主菜約 €16–24 · 官網可線上訂位 · +43 662 842796 · hello@zumzirkelwirt.at · 12/26 已訂位確認", "verify": false },
+    "szg-mirab":   { "gid": "ChIJK-tdP3uQdkcRVd3VZhHZ1Sw", "city": "szg", "name": "米拉貝爾宮與花園", "lat": 47.805443, "lng": 13.041694, "hours": "8:00–18:00 · 週日休（花園全時開放）", "verify": false },
+    "szg-mirabus": { "gid": "ChIJ21TPF3uQdkcRvd-12s6bReQ", "city": "szg", "name": "Mirabellplatz 巴士總站", "lat": 47.805910, "lng": 13.042777, "hours": "鹽礦接駁集合點 · 花園對面", "verify": false },
+    "szg-xmas":    { "city": "szg", "name": "Salzburger Christkindlmarkt", "lat": 47.797900, "lng": 13.046500, "hours": "11/19–1/1 · 一–四 10:00–20:30 · 12/25、12/26 皆 11:00–18:00", "verify": false },
+    "szg-salz":    { "gid": "ChIJnYNDR96UdkcRV0X4vTrptVM", "city": "szg", "name": "Salzwelten Salzburg 鹽礦", "lat": 47.667269, "lng": 13.089966, "hours": "冬季 9:00–15:00（末團）· 12/24 休", "verify": false, "offmap": true },
+    "szg-getr":    { "gid": "ChIJZ8whB2SQdkcRwk0_h9TXh5Q", "city": "szg", "name": "穀物街 Getreidegasse", "lat": 47.800032, "lng": 13.042427, "hours": "戶外 · 商店 12/25–26 休", "verify": false },
+    "szg-mozart":  { "city": "szg", "name": "莫札特出生地", "lat": 47.8001, "lng": 13.0435, "hours": "9:00–17:30 · 末入 17:00 · 12/24 只到 13:00", "verify": false },
+    "szg-fbahn":   { "gid": "ChIJaTxANGCQdkcR2fSoelCN6iQ", "city": "szg", "name": "要塞纜車 FestungsBahn", "lat": 47.796459, "lng": 13.046073, "hours": "12 月 9:00–20:30 · 下山免費步道 · Guest Mobility Ticket 不含纜車", "verify": false },
+    "szg-fest":    { "city": "szg", "name": "霍恩薩爾茲堡要塞", "lat": 47.7949, "lng": 13.0476, "hours": "10–12 月 9:30–17:00 · 末入 16:30 · 全年開 · 12/24 只到 14:00", "verify": false },
+    "szg-dom":     { "city": "szg", "name": "薩爾茲堡主教座堂", "lat": 47.7979, "lng": 13.0470, "hours": "免費 · 冬季約 8:00–17:00 · 彌撒時段勿擾 · 官方未明列，建議現場確認", "verify": true },
+
+    "hst-village": { "city": "hst", "name": "哈修塔特 Marktplatz 村中心", "gid": "ChIJK-ysTW02cUcRq_EF-izXaeU", "lat": 47.5624068, "lng": 13.6492914, "hours": "戶外 · 徒步區，車輛禁入", "verify": false },
+    "hst-skywalk": { "gid": "ChIJq7oizVA3cUcR4irrtZxljUk", "city": "hst", "name": "Skywalk 世界遺產觀景台", "lat": 47.5613198, "lng": 13.6436144, "hours": "纜車 9:00–16:30（11/2–1/6）· 12/24、12/31 停駛 · 來回 €29/人", "verify": false },
+    "hst-bader":   { "gid": "ChIJz1kqwVA3cUcRUoLGRfV8S3U", "city": "hst", "name": "Zum Bader Gastwirtschaft", "lat": 47.5620505, "lng": 13.6493855, "hours": "11:30–17:00 · 週三、四公休（12/27 為週日，有開）· 主菜約 €20–24", "verify": false },
+    "hst-brau":    { "gid": "ChIJafWAeW02cUcR-jlRfgdPaZY", "city": "hst", "name": "Bräugasthof 湖畔餐廳", "lat": 47.560576, "lng": 13.6479323, "hours": "11:00–21:00 · 週三公休 · 11/3–12/3 冬休已結束 · 據旅客反映只收現金 · 主菜約 €18–26", "verify": false },
+    "hst-heritage":{ "gid": "", "city": "hst", "name": "Heritage Cafe & Bar（備案）", "lat": 47.5630377, "lng": 13.6491345, "hours": "每日 11:30–22:00 · 需訂位 · +43 6134 20036", "verify": false },
+    "hst-pickup":  { "city": "hst", "name": "接駁集合點 Pension Bergfried", "gid": "ChIJnd9gIm42cUcRAhvo8TY-QeQ", "lat": 47.556673, "lng": 13.646084, "hours": "Echerntalweg 3 · 村中心南方 750 m", "verify": false, "kind": "transit" },
+    "hst-view":    { "city": "hst", "name": "經典明信片視角", "lat": 47.5650, "lng": 13.6470, "hours": "戶外 · 清晨人最少", "verify": false },
+    "hst-ferry":   { "city": "hst", "name": "哈修塔特渡船碼頭", "lat": 47.5628, "lng": 13.6503, "hours": "Stefanie 號 365 天營運 · 配合每班火車 · 單程 €3.5、來回 €6 · 船上現金購票", "verify": false },
+
+    "ckr-square":  { "city": "ckr", "name": "斯沃諾斯提廣場", "lat": 48.8109, "lng": 14.3151, "hours": "戶外", "verify": false },
+    "ckr-castle":  { "city": "ckr", "name": "庫倫洛夫城堡", "lat": 48.8130, "lng": 14.3159, "hours": "內部 11–3 月不開放 · 中庭與斗篷橋全時免費", "verify": false },
+    "ckr-tower":   { "city": "ckr", "name": "彩繪塔", "lat": 48.8128, "lng": 14.3162, "hours": "冬季營運只到 12/20 · 12/21 起關閉", "verify": false },
+    "ckr-mestak":  { "gid": "ChIJLT16DPtdc0cRfuSay0Ga_8M", "city": "ckr", "name": "Bistro Měšťák", "lat": 48.8107546, "lng": 14.3146674, "hours": "每日 11:00–21:00（五六至 22:00）· 主菜約 250–400 CZK", "verify": false },
+    "ckr-laibon":  { "gid": "ChIJXftHInZdc0cRruXoSK-3zMw", "city": "ckr", "name": "Laibon 素食餐廳", "lat": 48.8113954, "lng": 14.3158856, "hours": "Google 顯示每日 11:00–23:00（冬季時間查不到）· 主菜約 250–300 CZK · +420 775 676 654 · 有旅客提醒帶現金", "verify": true },
+    "ckr-maries":  { "gid": "ChIJoznAIXZdc0cR8-SR8wpGPjo", "city": "ckr", "name": "Tavern of the Two Maries", "lat": 48.8113697, "lng": 14.3156707, "hours": "每日 11:00–22:00 · 主菜約 250–400 CZK · 河畔中世紀老屋", "verify": false },
+    "ckr-mustek":  { "gid": "ChIJN0TeNaldc0cRZH1mwrouEho", "city": "ckr", "name": "Můstek Beer&Burger", "lat": 48.8110639, "lng": 14.3160795, "hours": "一 12:00–15:00 · 二三 12:00–20:00 · 四五 至 21:00 · 六日 至 22:00 · 漢堡約 225 CZK · 每晚客滿，需提前一天訂", "verify": false },
+    "ckr-satlava": { "gid": "ChIJu5bTM89Cc0cRvniK4giKJWg", "city": "ckr", "name": "Krčma Šatlava 中世紀地窖餐廳", "lat": 48.810692, "lng": 14.315907, "hours": "每日 11:00–22:00 · 中央明火現烤 · 需訂位", "verify": false },
+    "ckr-bend":    { "city": "ckr", "name": "伏爾塔瓦河曲觀景點", "lat": 48.8098, "lng": 14.3178, "hours": "戶外", "verify": false },
+
+    "ckr-busstn":  { "gid": "ChIJx4vnd09dc0cRHB0onQL2st8", "city": "ckr", "name": "Autobusové nádraží 巴士總站", "lat": 48.811619, "lng": 14.322548, "hours": "FlixBus 197 · 4 號月台 · 有寄物櫃", "verify": false, "kind": "transit" },
+    "prg-oldtown": { "city": "prg", "name": "舊城廣場市集", "lat": 50.0870, "lng": 14.4207, "hours": "11/28–1/6 · 10:00–22:00 · 12/31 攤位最晚到 22:00、熟食到午夜（2025 年做法）· 1/1 12:00 起", "verify": false },
+    "prg-clock":   { "city": "prg", "name": "天文鐘", "lat": 50.0870, "lng": 14.4203, "hours": "使徒報時 9:00–23:00 每整點 · 塔樓 12 月 9:00–20:00（12/31 到 16:00、1/1 11:00 起）", "verify": false },
+    "prg-charles": { "city": "prg", "name": "查理大橋", "lat": 50.0865, "lng": 14.4114, "hours": "戶外 · 全時", "verify": false },
+    "prg-castle":  { "city": "prg", "name": "布拉格城堡 · 聖維特", "lat": 50.0900, "lng": 14.4005, "hours": "園區 6:00–22:00 · 建物冬季 9:00–16:00 · 僅 12/24 閉館 · 去年 12/31 聖維特 9:00–15:00（末入 14:40）", "verify": false },
+    "prg-petrin":  { "city": "prg", "name": "佩特辛山", "lat": 50.0836, "lng": 14.3953, "hours": "纜車 2026/9/22 復駛（試營運）· 每天 7:00–22:15 約 10 分一班 · 單程 100 CZK（App 90）· 24／72 小時交通票免費", "verify": false },
+    "prg-josefov": { "city": "prg", "name": "猶太區 Josefov", "lat": 50.0903, "lng": 14.4178, "hours": "週日–週五 9:00–16:30 · 週六與猶太節日休 · 1/1 為 11:00–16:30", "verify": false },
+    "prg-vysehrad":{ "city": "prg", "name": "高堡 Vyšehrad", "lat": 50.0640, "lng": 14.4180, "hours": "園區全年免費開放 · 地窖與教堂另有時間", "verify": false },
+    "prg-dancing": { "city": "prg", "name": "跳舞的房子", "lat": 50.0755, "lng": 14.4141, "hours": "外觀全時", "verify": false },
+    "prg-manes":   { "city": "prg", "name": "Mánes 橋 · 魯道夫音樂廳前河岸", "lat": 50.0893, "lng": 14.4133, "hours": "戶外 · 正對布拉格城堡，往南看得到查理大橋", "verify": false },
+    "prg-letna":   { "city": "prg", "name": "Letná 公園 · 節拍器平台", "lat": 50.0945, "lng": 14.4160, "hours": "戶外 · 免費 · Čechův 橋頭的階梯上去", "verify": false },
+    "prg-powder":  { "city": "prg", "name": "火藥塔", "lat": 50.0872, "lng": 14.4278, "hours": "10–12 月 10:00–18:00", "verify": false },
+    "prg-lokal":   { "gid": "ChIJGWh--8GUC0cR4myQM-Wv3QI", "city": "prg", "name": "Lokál Dlouhá", "lat": 50.0906931, "lng": 14.4257574, "hours": "一–六 11:00–24:00 · 日 至 22:00 · 主菜約 200–300 CZK · 官網線上訂位 · +420 734 283 874", "verify": false },
+    "prg-savoy":   { "gid": "ChIJL8LeE_uUC0cRj_E1IjqlnKc", "city": "prg", "name": "Café Savoy", "lat": 50.080972, "lng": 14.4072993, "hours": "一–五 08:00–22:00 · 六日及假日 09:00–22:00 · Ambiente 集團 · 官網線上訂位 · +420 731 136 144 · 佩特辛纜車站旁", "verify": false },
+    "prg-glaubic": { "gid": "ChIJXXFEO-KUC0cRXxm7CSQYrzM", "city": "prg", "name": "U Glaubiců", "lat": 50.0876566, "lng": 14.4035272, "hours": "每日 10:30–23:00（全年）· 主菜約 250–350 CZK · +420 257 532 027 · info@restaurantuglaubicu.cz · 12/31 中午是否一般菜單待確認", "verify": true },
+    "prg-pivrnce": { "gid": "ChIJk-Fn7uiUC0cRETi1s2bwOAk", "city": "prg", "name": "U Pivrnce", "lat": 50.088354, "lng": 14.418544, "hours": "一–五 11:30–23:00 · 六日 12:00 起 · 國定假日可能變動 · 1/1 已確認有營業 · 主菜約 250–400 CZK · Maiselova 3 · +420 777 120 382 · maiselova@upivrnce.cz", "verify": false },
+    "prg-deer":    { "gid": "ChIJpXUbxu6UC0cRbl1MxAe0KmU", "city": "prg", "name": "Deer Restaurant（Iron Gate Hotel）", "lat": 50.0856634, "lng": 14.4198515, "hours": "12/31 跨年第一場 18:00–21:00 · 已付款 · Michalská 19 · +420 737 344 197 · info@deerprague.com", "verify": false },
+    "prg-mincovna":{ "gid": "ChIJm2N1DumUC0cR_7qczhYWur4", "city": "prg", "name": "Restaurace Mincovna", "lat": 50.0882963, "lng": 14.4212728, "hours": "一–五 11:30–23:00 · 六日 12:00 起 · 舊鑄幣廠建築 · 跨年夜固定套餐（2025 年為 1,900 CZK/人）", "verify": true },
+    "prg-kalendu": { "gid": "ChIJGz-lqliUC0cRLjke2Rmkk-M", "city": "prg", "name": "Restaurace U Kalendů", "lat": 50.0713045, "lng": 14.4145501, "hours": "11:30–23:30 · 廚房 14:30–17:00 休息 · 晚餐接單至 21:30 · 米其林必比登 · +420 732 947 574", "verify": false },
+    "prg-porks":   { "gid": "ChIJoV6PlgGVC0cR9H6ZwQWrJJQ", "city": "prg", "name": "Pork's（烤豬腳）", "lat": 50.087507, "lng": 14.406057, "hours": "每日 12:00–23:30 · 12/30 19:00 已訂（旻柔）· Mostecká 16，查理大橋小城區橋塔旁 · +420 725 181 828", "verify": false },
+    "prg-pho":     { "gid": "ChIJtcw8iI6UC0cR1kUcRQccoCo", "city": "prg", "name": "Pho Vietnam Anglická（越南河粉）", "lat": 50.0768151, "lng": 14.4332711, "hours": "每日 11:00–22:00 · 不用訂位 · 牛肉河粉、烤肉米線 bún chả · 平價 · +420 606 707 880", "verify": false },
+    "prg-kantyna": { "gid": "ChIJvfeLMZOUC0cRExw8WMgKv4E", "city": "prg", "name": "Kantýna 肉鋪餐廳", "lat": 50.0835041, "lng": 14.4289189, "hours": "一–六 11:30–23:00 · 日 至 22:00 · 現場取卡到櫃檯點肉，不接受一般訂位", "verify": false },
+    "prg-rudolf":  { "gid": "ChIJ4zz7t-eUC0cRYoyBVOzwQ-o", "city": "prg", "name": "魯道夫音樂廳 Rudolfinum", "lat": 50.089956, "lng": 14.415439, "hours": "德弗札克廳 · 1/1 15:00 新年下午音樂會 · 已訂正廳右第 4 排 28／29", "verify": false },
+    "prg-florenc": { "gid": "ChIJb677-b2UC0cRodGPvVtUOi0", "city": "prg", "name": "Praha Florenc 巴士總站", "lat": 50.089589, "lng": 14.440742, "hours": "地鐵 B/C 線轉乘 · 動線混亂，預留時間", "verify": false, "kind": "transit" },
+    "prg-staro":   { "gid": "ChIJf92JlOiUC0cRvZAbPVNyI7Q", "city": "prg", "name": "Staroměstská 地鐵站", "lat": 50.088356, "lng": 14.416843, "hours": "A 線 · 上車前務必打票", "verify": false, "kind": "transit" },
+    "prg-veles":   { "gid": "ChIJkwU5cDKVC0cRy6FPCMfGaIA", "city": "prg", "name": "Nádraží Veleslavín", "lat": 50.095653, "lng": 14.347537, "hours": "A 線終點轉 119 路巴士往機場", "verify": false, "kind": "transit" },
+    "prg-airport": { "city": "prg", "name": "布拉格機場 PRG", "lat": 50.1008, "lng": 14.2600, "hours": "", "verify": false, "kind": "transit" }
+  },
+
+  "days": [
+    {
+      "date": "12/22", "dow": "二", "city": "vie", "hotel": "h-vie",
+      "title": "落地維也納 · 只剩半天",
+      "sun": [7.70, 16.07],
+      "alerts": [
+        { "kind": "warn", "text": "今天是維也納唯一能好好逛街的下午（12/24 商店下午就關、12/25–26 國定假日）· Spittelberg 市集也只剩今晚，撐住時差出門" }
+      ],
+      "stops": [
+        { "t": "12:25", "p": "vie-airport", "label": "降落 VIE", "move": "plane", "min": 0 },
+        { "t": "13:10", "p": "vie-airport", "label": "非申根入境 · 領行李", "move": "wait", "min": 45, "note": "首次入境要按指紋、拍照（EES），尖峰可能排一小時以上 · ETIAS 還沒上路，不用申請 · 出關晚了就縮短教堂" },
+        { "t": "13:40", "p": "vie-hbf", "label": "搭 Railjet／REX7 到中央車站（不要搭 S7）", "move": "train", "min": 20, "note": "S7 因施工只開到 St. Marx（到 2027/10）· Railjet 每 30 分一班約 15 分、REX7 約 20 分 · 票：WienMobil App 買「7 Tage WIEN」＋ÖBB 售票機／App 加買機場到市界 €2.30，上車前都要啟用" },
+        { "t": "14:10", "p": "", "label": "飯店寄放行李（15:00 才能入住）", "move": "walk", "min": 12 },
+        { "t": "15:00", "p": "vie-steph", "label": "史蒂芬大教堂（約 50 分）", "move": "metro", "min": 12 },
+        { "t": "15:50", "p": "", "label": "史蒂芬廣場市集 · 就在教堂正門外，出來直接逛", "move": "walk", "min": 1 },
+        { "t": "16:10", "p": "vie-graben", "label": "逛黃金 U 字 · Graben → Kohlmarkt（Kärntner Straße 在廣場南側，想逛先繞過去）· 伴手禮今天買齊", "move": "walk", "min": 3, "note": "Manner 威化餅旗艦店（Stephansplatz 7）· Trześniewski 迷你開口三明治配小杯啤酒（Dorotheergasse 1，約 19:00 收）· Julius Meinl 咖啡食品店（Graben 19）· Demel 糖漬紫羅蘭、門口現做皇帝煎餅（Kohlmarkt 14，到 19:00）· 順路進 Peterskirche 看穹頂（免費）· 同一家店單筆超過 €75 可退稅" },
+        { "t": "17:45", "p": "", "label": "穿過米歇爾廣場、霍夫堡往 Spittelberg", "move": "walk", "min": 10 },
+        { "t": "18:15", "p": "vie-spittel", "label": "Spittelberg 聖誕市集 · 晚餐就在這吃", "move": "walk", "min": 12, "note": "馬鈴薯煎餅 Erdäpfelpuffer 加蒜醬、配 Punsch · 攤位多半收現金" },
+        { "t": "20:00", "p": "", "label": "U3 Volkstheater → Stephansplatz 轉 U1 回飯店（約 20 分）· 第一天早點睡", "move": "metro", "min": 20 }
+      ]
+    },
+    {
+      "date": "12/23", "dow": "三", "city": "vie", "hotel": "h-vie",
+      "title": "唯一的完整白天 · 宮殿日",
+      "sun": [7.72, 16.08],
+      "alerts": [],
+      "stops": [
+        { "t": "08:00", "p": "vie-15sw", "label": "早餐 · 15 sweet minutes（走 3 分）", "move": "walk", "min": 3, "note": "8:00 才開門 · 吃快一點或外帶，8:25 一定要出發去熊布朗宮" },
+        { "t": "09:00", "p": "vie-schonb", "label": "熊布朗宮 + 花園（Sisi Pass 已買 · 09:00–09:15 入場 · 3–4 小時）", "move": "metro", "min": 28, "note": "U1 Hauptbahnhof → Karlsplatz 換 U4 → Schönbrunn，約 25–30 分 · 票在簡志宇 Gmail，存一份到另一支手機 · 時段綁定、遲到作廢 · 宮殿約 75 分 → 走上 Gloriette 看全景 → 市集 10:00 開" },
+        { "t": "12:45", "p": "vie-schxmas", "label": "午餐 · 熊布朗宮聖誕市集小吃（起司麵疙瘩、炸麵餅、熱紅酒）", "move": "walk", "min": 5, "note": "別吃太飽，17:00 就是晚餐 · 想坐著取暖可去宮內 Joseph II" },
+        { "t": "14:30", "p": "vie-hofburg", "label": "霍夫堡 · 茜茜公主博物館", "move": "metro", "min": 25, "note": "持同一張 Sisi Pass 直接進場、免選時段 · 11/19 改版後是茜茜博物館＋皇帝寢宮＋銀器館一條路線走完，抓 1.5–2 小時 · 末入 16:30" },
+        { "t": "17:00", "p": "vie-ribs", "label": "晚餐 · Ribs of Vienna（已確認）· 16:45 從霍夫堡出發，走 Kohlmarkt → Graben 過去", "move": "walk", "min": 12, "note": "Weihburggasse 22 · 2 人 · 11/14 餐廳來信確認 · 份量大，兩人一份肋排加配菜就夠 · 昨天沒買齊的伴手禮順路補" },
+        { "t": "18:45", "p": "vie-amhof", "label": "市集最後一晚 · Am Hof → Freyung（飯後散步消化）", "move": "walk", "min": 8, "note": "逛完到 Freyung 3 的 DECENTRAL 喝咖啡吃蘋果卷（Café Central 整修期間的臨時店，到 22:00；本店重開的話就在隔壁 Herrengasse 14）· 順路穿過 Ferstel 拱廊" }
+      ]
+    },
+    {
+      "date": "12/24", "dow": "四", "city": "vie", "hotel": "h-vie",
+      "title": "平安夜 · 城市慢慢關起來",
+      "sun": [7.73, 16.09],
+      "alerts": [
+        { "kind": "warn", "text": "天氣預報（12/20 查）：下午起小雨、有風，約 6–9°C · 帶傘和防水外套 · 晚上夜遊遇雨就縮短，直接搭 U1 回飯店" },
+        { "kind": "warn", "text": "平安夜城市提早關：超市 13:00、貝維德雷宮 14:00、商店約 13:00–14:00、市政廳市集 18:30、大教堂 18:00–23:00 不開放" }
+      ],
+      "stops": [
+        { "t": "08:00", "p": "vie-goldegg", "label": "早餐 · Café Goldegg（維也納式早餐、蘋果卷）", "move": "walk", "min": 6, "note": "平安夜營業時間未公布 · 沒開就去車站 Ströck（5:00 開）" },
+        { "t": "09:00", "p": "vie-belv", "label": "貝維德雷宮 · 克林姆〈吻〉（門票已買 · 09:00 入場）", "move": "walk", "min": 9, "note": "票在簡志宇 Gmail，存一份到另一支手機 · 〈吻〉在上宮樓上，一開門先去看" },
+        { "t": "11:00", "p": "vie-nasch", "label": "納許市場 · 就地吃午餐（熟食攤、生蠔、中東烤肉）· 12:00 準時收攤", "move": "metro", "min": 18, "note": "旁邊 Linke Wienzeile 38–40 是華格納的花磚樓，往市區方向走到底是分離派會館的金色圓頂，都是看外觀" },
+        { "t": "12:30", "p": "vie-hundert", "label": "百水公寓 · 只能看外觀，所以不怕它關門", "move": "metro", "min": 25 },
+        { "t": "13:30", "p": "vie-strauss", "label": "城市公園 · 小約翰史特勞斯金像", "move": "walk", "min": 20 },
+        { "t": "14:15", "p": "vie-mtp", "label": "瑪麗亞特蕾莎廣場聖誕村 · 兩座博物館中間，免費", "move": "tram", "min": 12 },
+        { "t": "15:15", "p": "vie-landtmann", "label": "Café Landtmann 坐下來喝咖啡、吃蛋糕 · 晚上要在戶外待兩個多小時，先取暖", "move": "walk", "min": 10, "note": "營業時間沒開就直接去市政廳慢慢逛" },
+        { "t": "16:00", "p": "vie-rathaus", "label": "平安夜晚餐 · 市政廳市集邊逛邊吃（17:50 離開）", "move": "walk", "min": 3, "note": "推薦起司香腸 Käsekrainer、碎鬆餅 Kaiserschmarrn、烤馬鈴薯、糖炒栗子配 Punsch · 兩人約 €40–60 · 杯子押金約 €4–5 · 戶外很冷，穿最厚的" },
+        { "t": "17:55", "p": "vie-votiv", "label": "沃地夫教堂看光雕 Infinity of Light · 只看外觀", "move": "walk", "min": 6, "note": "雙塔之間 28 m 的無限符號光雕 · 有人拍到整點會有動態燈光，18:00 前到 · 最佳角度：對面 Sigmund-Freud-Park" },
+        { "t": "18:25", "p": "vie-kaern", "label": "夜遊 · 國會 → 英雄廣場 → 城堡花園 → 歌劇院 → Kärntner Straße 吊燈 → 史蒂芬大教堂", "move": "walk", "min": 30, "note": "一年裡街上最空的一晚 · 歌劇院後方 Albertina 露台是拍歌劇院夜景的點 · 想看午夜彌撒：22:30 塔上銅管、24:00 Christmette（2025 年時間，地鐵整晚都有）" },
+        { "t": "20:00", "p": "", "label": "U1 Stephansplatz → Südtiroler Platz 回飯店", "move": "metro", "min": 12 }
+      ]
+    },
+    {
+      "date": "12/25", "dow": "五", "city": "szg", "hotel": "h-szg",
+      "title": "聖誕節 · 移動到薩爾茲堡",
+      "sun": [8.02, 16.27],
+      "alerts": [
+        { "kind": "alert", "text": "火車限搭 11:57 IC 642、不可取消 — 11:45 前到月台 · 今天全奧地利幾乎停業" }
+      ],
+      "stops": [
+        { "t": "10:30", "p": "vie-stroeck", "label": "早餐 · Ströck 車站店（聖誕節全城打烊，這裡有開）", "move": "walk", "min": 9 },
+        { "t": "11:15", "p": "vie-hbf", "label": "退房（12:00 前）· 步行至 Wien Hbf（11:45 前到月台）", "move": "walk", "min": 11 },
+        { "t": "11:57", "p": "vie-hbf", "label": "ÖBB IC 642 出發（已訂 · 限搭此班）", "move": "train", "min": 172, "note": "Wien Hbf 3–12 月台 · Sparschiene 2 人 €54.80（旻柔付）· 車票與座位號在旻柔的 ÖBB App" },
+        { "t": "14:49", "p": "szg-hbf", "label": "抵達薩爾茲堡 · 站內超市採買晚餐", "move": "train", "min": 0 },
+        { "t": "15:00", "p": "", "label": "入住 · 步行 1–2 分", "move": "walk", "min": 2 },
+        { "t": "15:30", "p": "szg-mirab", "label": "米拉貝爾花園 · 趁天還亮（16:16 日落）", "move": "walk", "min": 11 },
+        { "t": "16:30", "p": "szg-xmas", "label": "主教座堂廣場聖誕市集（今天 11:00–18:00）· 順便進主教座堂", "move": "walk", "min": 15, "note": "走 Makartsteg 鎖橋過河、穿穀物街過去 · 市集吃 Bosna 香腸堡配熱紅酒 · 主教座堂假日 13:00–18:00，€7/人" },
+        { "t": "19:00", "p": "", "label": "晚餐 · 超市自備或車站區餐飲", "move": "walk", "min": 0, "note": "車站 SPAR 聖誕節照常營業（往年 12/25 是 8:00–23:00）· 下車時先買好" }
+      ]
+    },
+    {
+      "date": "12/26", "dow": "六", "city": "szg", "hotel": "h-szg",
+      "title": "鹽礦上午 · 舊城與要塞",
+      "sun": [8.02, 16.28],
+      "alerts": [
+        { "kind": "alert", "text": "9:10 Mirabellplatz 2 集合、9:15 準時發車 — 8:45 前一定要出門" }
+      ],
+      "stops": [
+        { "t": "08:00", "p": "szg-crobag", "label": "早餐 · Le Crobag 車站店（起司可頌）", "move": "walk", "min": 2 },
+        { "t": "08:45", "p": "", "label": "出發 · 步行往 Mirabellplatz", "move": "walk", "min": 14 },
+        { "t": "09:10", "p": "szg-mirabus", "label": "集合 · Mirabellplatz 2 巴士總站", "move": "wait", "min": 0 },
+        { "t": "09:15", "p": "", "label": "接駁巴士發車 → Bad Dürrnberg", "move": "bus", "min": 45 },
+        { "t": "10:00", "p": "szg-salz", "label": "鹽礦導覽 · 礦車、滑道、地底鹽湖木筏", "move": "walk", "min": 0, "note": "套裝含門票 €69/人 · 礦坑約 12°C，穿外套和好走的鞋 · 12:15 回到 Mirabellplatz" },
+        { "t": "12:15", "p": "szg-mirabus", "label": "接駁回到 Mirabellplatz", "move": "bus", "min": 45 },
+        { "t": "12:45", "p": "szg-zirkel", "label": "午餐 · Zirkelwirt（已訂位 · 薩爾茲堡烤豬、起司麵疙瘩）", "move": "walk", "min": 14, "note": "座位保留到 14:45 · Pfeifergasse 14 · +43 662 842796" },
+        { "t": "13:50", "p": "szg-getr", "label": "穀物街 · 假日只看鍛鐵招牌", "move": "walk", "min": 5 },
+        { "t": "14:10", "p": "szg-mozart", "label": "莫札特出生地", "move": "walk", "min": 3 },
+        { "t": "14:45", "p": "szg-fbahn", "label": "搭要塞纜車上山", "move": "walk", "min": 10 },
+        { "t": "15:00", "p": "szg-fest", "label": "霍恩薩爾茲堡要塞 · 16:17 日落全城視野", "move": "funi", "min": 3, "note": "Basic 票含纜車 €15.50/人 · 9:30–17:00，末入 16:30" },
+        { "t": "16:50", "p": "szg-dom", "label": "步行下山（免費）· 聖彼得墓園 → 聖誕市集（到 18:00）", "move": "walk", "min": 12, "note": "晚餐前坐一下：Café Mozart（Getreidegasse 22，今天到 20:00）或 Café Glockenspiel（Mozartplatz，到 19:30）· 之後沿穀物街走到底，穿 Neutor 隧道去餐廳" },
+        { "t": "19:00", "p": "szg-irodion", "label": "晚餐 · Restaurant IRODION 希臘菜（已訂位 · 飯店代訂）", "move": "walk", "min": 14, "note": "飯店 Andreas 代訂，Chien 名下 · 改期打 +43 662 842918 · 份量大" }
+      ]
+    },
+    {
+      "date": "12/27", "dow": "日", "city": "hst", "hotel": "h-hst",
+      "title": "前往哈修塔特",
+      "sun": [8.00, 16.26],
+      "alerts": [
+        { "kind": "warn", "text": "住宿不可退，火車一定要搭上 · 12 月出發前用 Scotty 再查一次班表（Salzburg Hbf → Hallstatt，27.12.2026）" }
+      ],
+      "stops": [
+        { "t": "08:15", "p": "szg-crobag", "label": "早餐 · Le Crobag，順道買 12/28 的早餐", "move": "walk", "min": 2 },
+        { "t": "09:50", "p": "szg-hbf", "label": "退房 · 步行至車站（飯店就在對面）", "move": "walk", "min": 2 },
+        { "t": "10:11", "p": "szg-hbf", "label": "IC 641 出發（已訂 · 有座位）→ 11:09 Attnang-Puchheim 轉 REX 70（往 Selzthal）", "move": "train", "min": 133, "note": "FLEX 2 人 €63.80（簡志宇付）· IC 段有座位、REX 自由座 · 12/27–28 任何班次都能搭 · 後備 11:11 IC 643，13:47 到 · 11/26 ÖBB 寄「班表變更」通知，但 App 顯示票仍有效、車次與時間不變 · 12/13 新年度班表上路後再用 App 查一次" },
+        { "t": "12:24", "p": "", "label": "抵達 Hallstatt 火車站（湖東岸）· 下車走到碼頭", "move": "walk", "min": 3 },
+        { "t": "12:30", "p": "hst-ferry", "label": "渡船過湖進村（經典畫面）", "move": "ferry", "min": 10 },
+        { "t": "12:45", "p": "hst-bader", "label": "午餐 · Zum Bader · 下船走 2 分，帶著行李直接去", "move": "walk", "min": 2, "note": "可刷卡 · 晚餐要吃湖魚，午餐點別的 · 進門先問行李放哪" },
+        { "t": "14:00", "p": "", "label": "拖行李走到 Lahn 區公寓 · 剛好入住", "move": "walk", "min": 12 },
+        { "t": "14:30", "p": "hst-skywalk", "label": "Salzbergbahn 纜車上 Skywalk 觀景台 · 天氣好才上去，起霧就跳過", "move": "funi", "min": 3, "note": "山下站在 Lahn，公寓走過去約 5 分 · 抓一小時" },
+        { "t": "15:45", "p": "hst-village", "label": "Marktplatz 村中心", "move": "walk", "min": 12 },
+        { "t": "16:15", "p": "hst-view", "label": "明信片視角 · 16:16 日落後村子亮燈最好拍", "move": "walk", "min": 8 },
+        { "t": "17:00", "p": "", "label": "團客散去 · 村子最安靜的時刻", "move": "walk", "min": 0 },
+        { "t": "18:00", "p": "hst-brau", "label": "晚餐 · Bräugasthof 湖畔（湖魚、白鮭）· 已寫信訂位、待回覆", "move": "walk", "min": 4, "note": "據說只收現金，帶足歐元 · 21:00 打烊 · 備案 Heritage Cafe & Bar（+43 6134 20036）" }
+      ]
+    },
+    {
+      "date": "12/28", "dow": "一", "city": "ckr", "hotel": "h-ckr",
+      "title": "哈修塔特清晨 · 移動到庫倫洛夫",
+      "sun": [8.00, 16.27],
+      "alerts": [
+        { "kind": "alert", "text": "CK Shuttle 08:45 · 預訂 見信箱 · 集合 Pension Bergfried 前停車場 · ⚠ 奧地利對進村接駁有限制、CK Shuttle 還在等當地決定，12/10 前沒答覆就啟動備案（見待辦）· 前一晚收好行李" }
+      ],
+      "stops": [
+        { "t": "07:30", "p": "", "label": "早餐 · 公寓吃前一天買的麵包", "move": "walk", "min": 0, "note": "公寓不含早餐、清晨村裡沒店開 — 12/27 在薩爾茲堡車站先買好" },
+        { "t": "07:50", "p": "", "label": "湖邊藍調時刻拍照（Lahn 區湖畔，不走遠）", "move": "walk", "min": 3 },
+        { "t": "08:20", "p": "", "label": "回住處拿行李 · 退房", "move": "walk", "min": 3 },
+        { "t": "08:35", "p": "hst-pickup", "label": "到集合點 Pension Bergfried 前停車場（提早 10 分鐘）", "move": "walk", "min": 2 },
+        { "t": "08:45", "p": "", "label": "CK Shuttle 小巴出發（已付款 · 見信箱）", "move": "van", "min": 180, "note": "送到 Hotel The OLDINN 門口 · 旻柔付 CZK 4,400（NT$6,750）· 備案：改在 Hallstatt 火車站或 Bad Goisern 上車，或火車經 Linz（6 小時以上）" },
+        { "t": "11:45", "p": "ckr-square", "label": "抵達 Hotel The OLDINN · 寄放行李（入住 15:00）", "move": "walk", "min": 2, "note": "飯店門口的廣場就是聖誕市集（到 1/6）· 熱蜂蜜酒 medovina、煙囪捲 trdelník" },
+        { "t": "12:15", "p": "ckr-mestak", "label": "午餐 · Bistro Měšťák（牛頰肉、烤豬里肌）· 就在飯店旁", "move": "walk", "min": 2 },
+        { "t": "13:30", "p": "ckr-mustek", "label": "順路到 Můstek 當面訂隔天晚餐（週一只開到 15:00）", "move": "walk", "min": 3 },
+        { "t": "13:50", "p": "ckr-castle", "label": "城堡外觀 · 舊城初探（多出一小時白天）", "move": "walk", "min": 8, "note": "城堡入口的護城壕養了熊，路過看一眼（冬天不一定出來）" },
+        { "t": "16:00", "p": "ckr-bend", "label": "河曲觀景點 · 黃昏", "move": "walk", "min": 10 },
+        { "t": "18:00", "p": "ckr-satlava", "label": "晚餐 · Krčma Šatlava 中世紀地窖（已訂位）", "move": "walk", "min": 6, "note": "Šatlavská 157 · 主菜約 280–450 CZK，現場結帳" }
+      ]
+    },
+    {
+      "date": "12/29", "dow": "二", "city": "ckr", "hotel": "h-ckr",
+      "title": "庫倫洛夫整日",
+      "sun": [8.03, 16.14],
+      "alerts": [],
+      "stops": [
+        { "t": "09:30", "p": "", "label": "舊城巷弄漫步 · 早上人最少", "move": "walk", "min": 0, "note": "百年照相館 Seidel 冬季週一、二休，今天不開 · 想看全景：Křížová hora 山丘小教堂，走約 25 分" },
+        { "t": "11:45", "p": "ckr-laibon", "label": "午餐 · Laibon 素食餐廳（咖哩、dhal）· 河畔老屋", "move": "walk", "min": 6, "note": "營業時間出發前再確認、可能只收現金 · 沒開就去隔壁兩個瑪莉客棧" },
+        { "t": "13:30", "p": "ckr-castle", "label": "庫倫洛夫城堡 · 四進中庭與斗篷橋", "move": "walk", "min": 8, "note": "彩繪塔、城堡博物館冬季只開到 12/20，內部無導覽 · 中庭、斗篷橋、觀景台全時免費" },
+        { "t": "15:30", "p": "ckr-castle", "label": "城堡第五中庭觀景台 · 16:08 日落，從上面看舊城屋頂亮燈", "move": "walk", "min": 3 },
+        { "t": "18:00", "p": "ckr-mustek", "label": "晚餐 · Můstek Beer&Burger（訂位信已寄 · 沒回就 12/28 當面訂）", "move": "walk", "min": 8, "note": "週二只開到 20:00 · +420 799 040 933 · 招牌 MŮSTEK BURGER、地瓜薯條" }
+      ]
+    },
+    {
+      "date": "12/30", "dow": "三", "city": "prg", "hotel": "h-prg",
+      "title": "移動到布拉格",
+      "sun": [8.02, 16.08],
+      "alerts": [
+        { "kind": "warn", "text": "09:15 前到巴士站 — 從 Old Inn 拖行李上坡抓 15 分鐘" }
+      ],
+      "stops": [
+        { "t": "08:50", "p": "ckr-busstn", "label": "提早退房 · 步行至 Autobusové nádraží（上坡）", "move": "walk", "min": 15 },
+        { "t": "09:30", "p": "", "label": "FlixBus 197 → 布拉格 Florenc（4 號月台）", "move": "bus", "min": 165, "note": "座位 14C/14D · 4 號月台 · 訂位代號 見信箱" },
+        { "t": "12:15", "p": "prg-florenc", "label": "抵達 Florenc · 地鐵 B 線 1 站 → Náměstí Republiky", "move": "metro", "min": 12, "note": "換錢別用街邊「0% 手續費」的換匯店和 Euronet 提款機，直接刷卡或用銀行 ATM" },
+        { "t": "12:50", "p": "", "label": "Ventana 寄放行李（入住 14:00）· 舊城廣場旁 0.1 km", "move": "walk", "min": 6 },
+        { "t": "13:15", "p": "prg-lokal", "label": "午餐 · Lokál Dlouhá（已訂位 · 見信箱）", "move": "walk", "min": 5, "note": "Dlouhá 33 · 燉牛肉、韃靼生牛肉、坦克啤酒" },
+        { "t": "14:30", "p": "prg-oldtown", "label": "舊城廣場市集（天亮時最好逛）", "move": "walk", "min": 2 },
+        { "t": "15:00", "p": "prg-clock", "label": "天文鐘整點報時", "move": "walk", "min": 1 },
+        { "t": "15:10", "p": "prg-clock", "label": "登舊市政廳塔樓 · 16:05 日落，從上面看市集亮燈", "move": "walk", "min": 1, "note": "350 CZK/人，搭電梯另加 100 CZK · 12 月開到 20:00" },
+        { "t": "16:20", "p": "prg-oldtown", "label": "市集夜景 · 燈飾亮起", "move": "walk", "min": 1 },
+        { "t": "17:00", "p": "prg-powder", "label": "火藥塔 → 市民會館咖啡廳 Kavárna Obecní dům 喝咖啡取暖", "move": "walk", "min": 6, "note": "新藝術風大廳，就在火藥塔隔壁" },
+        { "t": "18:15", "p": "prg-charles", "label": "走回舊城廣場、經 Karlova 街過查理大橋（夜景）", "move": "walk", "min": 25 },
+        { "t": "19:00", "p": "prg-porks", "label": "晚餐 · Pork's 烤豬腳（已訂位 · 旻柔訂）", "move": "walk", "min": 5, "note": "Mostecká 16 · 烤豬腳很大，兩人一份加配菜就夠" }
+      ]
+    },
+    {
+      "date": "12/31", "dow": "四", "city": "prg", "hotel": "h-prg",
+      "title": "跨年夜",
+      "sun": [8.02, 16.10],
+      "alerts": [
+        { "kind": "alert", "text": "20:00 起舊城廣場、查理大橋周邊封路 · 沒有官方煙火，街頭亂放，避開窄巷 · 地鐵延長到約 02:30" }
+      ],
+      "stops": [
+        { "t": "09:00", "p": "prg-castle", "label": "布拉格城堡 · 聖維特（22 路電車直達）", "move": "tram", "min": 20, "note": "基本路線票 450 CZK/人（聖維特、舊皇宮、聖喬治、黃金巷），現場買 · 9:00 開門先進聖維特" },
+        { "t": "12:15", "p": "prg-savoy", "label": "午餐 · Café Savoy 老咖啡館（已訂位 · 見信箱）· 22 路電車到 Újezd", "move": "tram", "min": 12, "note": "11:40 離開城堡，走 Nerudova 街下山（看老房子的門牌徽章）到 Malostranské náměstí，再搭電車 2 站到 Újezd · 招牌法式吐司、větrník 泡芙" },
+        { "t": "14:00", "p": "prg-petrin", "label": "佩特辛山 · 纜車 9/22 已復駛，Újezd 站上山", "move": "tram", "min": 15, "note": "單程 100 CZK，持 24／72 小時交通票免費 · 山頂瞭望塔 299 階，16:06 日落看全城（塔的冬季時間現場確認）" },
+        { "t": "16:30", "p": "", "label": "回飯店休息 · 換保暖裝備", "move": "tram", "min": 20 },
+        { "t": "17:45", "p": "", "label": "出發 · 步行往 Deer（Michalská 19）", "move": "walk", "min": 6 },
+        { "t": "18:00", "p": "prg-deer", "label": "跨年晚餐 · Deer Restaurant 4 道套餐（已付款 · 第一場到 21:00）", "move": "walk", "min": 6, "note": "Michalská 19 · 已付 4,980 CZK · 現場另加 12.5% 服務費與飲料 · 只保留 15 分鐘，別遲到" },
+        { "t": "21:15", "p": "prg-oldtown", "label": "舊城廣場跨年舞台 · 現場樂團和 DJ，免費 · 飯店就在旁邊，冷了隨時回去", "move": "walk", "min": 6, "note": "今年確定 19:00–24:00 · So Fine 樂團＋DJ Jan Meruna · 免費 · 23:00 後廣場會擠爆：要去 Letná 就在那之前離開；想留下來跨年就站靠 Celetná 街那一側，離飯店近、好撤退" },
+        { "t": "22:20", "p": "prg-letna", "label": "走 Pařížská 街過 Čechův 橋，爬階梯上 Letná 公園節拍器平台 · 在地人最推的跨年點，俯瞰全城夜景與各區民間煙火", "move": "walk", "min": 20, "note": "山上風大，穿最厚的 · 階梯結冰要小心 · 天氣差就改去 Mánes 橋（河邊平地，走 10 分，正對城堡）" },
+        { "t": "00:00", "p": "prg-letna", "label": "跨年", "move": "walk", "min": 0 },
+        { "t": "00:40", "p": "", "label": "下山走回飯店（Pařížská 街晚上不通車）", "move": "walk", "min": 20 }
+      ]
+    },
+    {
+      "date": "1/1", "dow": "五", "city": "prg", "hotel": "h-prg",
+      "title": "元旦 · 布拉格最後整日",
+      "sun": [8.02, 16.11],
+      "alerts": [
+        { "kind": "alert", "text": "15:00 音樂會 · 德弗札克廳正廳右側第 4 排 28／29 號 · 訂單 見信箱 · 今天假日班表，早上交通晚開" }
+      ],
+      "stops": [
+        { "t": "10:00", "p": "", "label": "新年早晨散步 · 舊城廣場 → Pařížská 街 → 老新猶太會堂外觀", "move": "walk", "min": 10 },
+        { "t": "11:00", "p": "prg-josefov", "label": "猶太博物館（元旦 11:00 才開）· 精選平卡斯會堂、舊猶太墓園、西班牙會堂", "move": "walk", "min": 3, "note": "門票 600 CZK/人 · 一張票含 6 處，三天內有效 · 12:15 去吃午餐，飯後若有空再回來看" },
+        { "t": "12:15", "p": "prg-pivrnce", "label": "午餐 · U Pivrnce（已訂位 · 1/1 有營業）· 大蒜湯、燉牛肉佐奶油醬 · 音樂廳走 5 分", "move": "walk", "min": 5, "note": "14:30 前離開去音樂廳" },
+        { "t": "14:30", "p": "prg-rudolf", "label": "魯道夫音樂廳進場 · 走路 5 分鐘", "move": "walk", "min": 5 },
+        { "t": "15:00", "p": "prg-rudolf", "label": "捷克愛樂新年下午音樂會 · 正廳第 4 排", "move": "walk", "min": 0 },
+        { "t": "16:20", "p": "", "label": "散場 · 沿河岸往南走", "move": "walk", "min": 15 },
+        { "t": "16:40", "p": "", "label": "Café Slavia 或 Café Louvre 喝咖啡 · 百年咖啡館，Slavia 窗邊看得到城堡夜景", "move": "walk", "min": 0, "note": "Slavia 在國家劇院對面、Louvre 在 Národní 22 · 元旦營業時間當天確認" },
+        { "t": "18:20", "p": "prg-dancing", "label": "跳舞的房子 · 夜間打燈", "move": "walk", "min": 12 },
+        { "t": "19:00", "p": "prg-kalendu", "label": "晚餐 · U Kalendů（已訂位 · 見信箱）· 就在跳舞的房子旁", "move": "walk", "min": 3, "note": "米其林必比登 · 煙燻鰻魚、虹鱒、自家酸種麵包" },
+        { "t": "21:00", "p": "prg-oldtown", "label": "舊城廣場市集最後一次（開到 22:00）· 沿河搭電車或走 25 分", "move": "tram", "min": 20 },
+        { "t": "22:00", "p": "", "label": "回飯店收行李 · 明天 14:45 的飛機", "move": "walk", "min": 5 }
+      ]
+    },
+    {
+      "date": "1/2", "dow": "六", "city": "prg", "hotel": "h-prg",
+      "title": "回程",
+      "sun": [8.02, 16.12],
+      "alerts": [],
+      "stops": [
+        { "t": "10:00", "p": "prg-clock", "label": "退房前最後散步", "move": "walk", "min": 2 },
+        { "t": "10:50", "p": "prg-staro", "label": "退房（11:00 前）· 步行至 Staroměstská", "move": "walk", "min": 9 },
+        { "t": "11:15", "p": "prg-veles", "label": "地鐵 A 線 → Nádraží Veleslavín", "move": "metro", "min": 15 },
+        { "t": "11:40", "p": "", "label": "59 路無軌電車 → 機場（站牌在地鐵站出口旁）", "move": "bus", "min": 17 },
+        { "t": "12:00", "p": "prg-airport", "label": "抵達 PRG 第一航廈 · 起飛前 2h45m", "move": "walk", "min": 5, "note": "有退稅單：商品先別託運，要給海關看，蓋章後到 1 航廈 1 樓 Interchange 櫃台領錢 — 要辦就提早 30–45 分鐘出門" },
+        { "t": "14:45", "p": "", "label": "EK140 起飛", "move": "plane", "min": 0 }
+      ]
+    }
+  ],
+
+  "//costs": "住宿不必寫在這裡，引擎會自動從 hotels 的 amt/cur 抓。cat: flight 機票 / move 城際交通 / play 門票活動 / food 餐飲 / misc 其他。cur: TWD / EUR / CZK，匯率在 meta.fx。status: paid 已付 / booked 已訂未付 / pending 待付。by: 付款人或卡別，會自動彙總成分攤表。",
+
+  "costs": [
+    {"id": "x1", "cat": "flight", "label": "Emirates 來回機票 · 2 人", "amt": 71296, "cur": "TWD", "status": "paid", "by": "吳旻柔", "note": "EK367/EK127 · EK140/EK366 · 吳旻柔先付，10/10 兩人已結清", "settled": "2026-10-10"},
+    {"id": "x2", "cat": "move", "label": "FlixBus 197 · CK → 布拉格", "amt": 23.47, "cur": "EUR", "status": "paid", "by": "大戶卡", "note": "12/30 · 代號 見信箱 · 2 人"},
+    {"id": "x3", "cat": "play", "label": "薩爾茲堡鹽礦 · 接駁含門票 2 人", "amt": 138, "cur": "EUR", "status": "paid", "by": "大戶卡", "note": "12/26 · €69/人 · 已訂"},
+    {"id": "x4", "cat": "play", "label": "捷克愛樂新年下午音樂會 2 人", "amt": 3200, "cur": "CZK", "status": "paid", "by": "大戶卡", "note": "1/1 15:00 · 正廳右第 4 排 28／29 · 訂單 見信箱"},
+    {"id": "x5", "cat": "food", "label": "Deer 跨年晚餐 · 2 人", "amt": 4980, "cur": "CZK", "status": "paid", "by": "大戶卡", "note": "12/31 18:00 · 4 道套餐 · 現場另加 12.5% 服務費"},
+    {"id": "x6", "cat": "move", "label": "ÖBB IC 642 · 維也納 → 薩爾茲堡", "amt": 1984, "cur": "TWD", "status": "paid", "by": "吳旻柔", "note": "12/25 11:57 · Sparschiene 2 人 €54.80（不含座位）· 不可取消"},
+    {"id": "x8", "cat": "move", "label": "ÖBB IC 642 座位預約 · 2 人", "amt": 6, "cur": "EUR", "status": "paid", "by": "吳旻柔", "note": "12/25 維也納 → 薩爾茲堡 · 另外加購"},
+    {"id": "x7", "cat": "move", "label": "ÖBB IC 641＋REX 70 · 薩爾茲堡 → 哈修塔特", "amt": 2304, "cur": "TWD", "status": "paid", "by": "簡志宇", "note": "12/27 10:11 · FLEX 2 人 €63.80 含座位 · 12/26 前可免費取消"},
+    {"id": "x9", "cat": "move", "label": "CK Shuttle · 哈修塔特 → 庫倫洛夫 · 2 人", "amt": 6750, "cur": "TWD", "status": "paid", "by": "吳旻柔", "note": "12/28 08:45 · CZK 4,400 · 預訂 見信箱 · 待確認"},
+    {"id": "x10", "cat": "play", "label": "Sisi Pass · 熊布朗宮＋茜茜博物館 2 人", "amt": 4960, "cur": "TWD", "status": "paid", "by": "簡志宇", "note": "12/23 熊布朗宮 09:00–09:15 時段 · €69/人（€138）· 茜茜博物館免選時段 · 票在 Gmail"},
+    {"id": "x11", "cat": "play", "label": "上貝維德雷宮門票 2 人", "amt": 1653, "cur": "TWD", "status": "paid", "by": "簡志宇", "note": "12/24 09:00 時段 · €23/人（€46）· 票在 Gmail"}
+  ],
+
+  "todos": [
+    {"id": "t3", "task": "追 CK Shuttle：哈修塔特接駁限制是否解除（已處理）", "when": "11/11 CK Shuttle 回覆：在等奧地利方決定，限制沒解除就全額退款 · 出發前 7 天（約 12/21）前可退 · 已問／要問：限制持續的話能否改在村外接（Hallstatt 火車站、Bad Goisern）· 11/22 查：CK Shuttle 官網沒有公告、仍寫可在哈修塔特任何地點上車；查不到哈修塔特新的禁令，但奧地利警方 4/14、10/22 在哈修塔特抽查小巴與遊覽車（違反客運法規、罰約 €12,000），限制很可能跟這個有關 · 11/22 再寫信要明確答覆 · 12/10 前沒有明確答覆就啟動備案", "prio": "high", "done": true, "due": "2026-12-01"},
+    {"id": "t6", "task": "12/25 聖誕節晚餐備案（薩爾茲堡）", "when": "已定：車站 SPAR 超市買回飯店吃（往年 12/25 8:00–23:00）· 14:49 下車時順便買", "prio": "mid", "done": true, "due": "2026-12-01"},
+    {"id": "t9", "task": "薩爾茲堡飯店 pre-check-in 取得 Guest Mobility Ticket", "when": "出發前", "prio": "mid", "done": false, "due": "2026-12-15"},
+    {"id": "t10", "task": "維也納 7 日票「7 Tage WIEN」數位版 €25.20/人（72 小時票 2026 起停售）", "when": "WienMobil App 先下載，落地再啟用 · 機場段另買 €2.30 · 沒有閘門但會查票，證件帶著", "prio": "mid", "done": false, "due": "2026-12-22"},
+    {"id": "t12", "task": "歐洲上網 eSIM / 漫遊", "when": "出發前", "prio": "mid", "done": true, "due": "2026-12-14"},
+    {"id": "t16", "task": "布拉格 Ventana 自動扣款 NT$30,194（要改主意須 12/8 前取消）", "when": "確認卡片額度足夠 · 扣款後即不可退", "prio": "mid", "done": true, "due": "2026-12-06"},
+    {"id": "t20", "task": "訂 12/29 Můstek Beer&Burger 晚餐 18:00", "when": "9/27 已寫信 info@mustek.pub ＋ Instagram 私訊 @mustek.pub，待回覆 · 評論說他們要「前一天訂」，沒回就 12/28 14:30 當面訂（週一只開到 15:00）· 電話 +420 799 040 933", "prio": "high", "done": false, "due": "2026-10-10"},
+    {"id": "t21", "task": "確認 12/27 Bräugasthof 晚餐 18:00（哈修塔特）", "when": "房東代訂一直沒下文 · 11/14 改自己寫信給餐廳 · 一週沒回就打 +43 6134 8221 · 住村裡 18:00 直接去也多半有位 · 備案 Heritage", "prio": "high", "done": false, "due": "2026-11-21"}
+  ]
+}
+</script>
+
+<style>
+/* ═══════════════════════════════════════════════════════════
+   中歐冬季 · 視覺系統
+   排版靠字級、字重與留白建立層級；顏色只用在真正需要指認的地方。
+   每個城市有專屬主色，切換日期時整站跟著換。
+   ═══════════════════════════════════════════════════════════ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+:root{
+  color-scheme: light;
+
+  /* 城市主色 — 由 JS 依當日城市寫入 */
+  --acc:  #E8A33D;   /* 填色、標記 */
+  --accT: #946827;   /* 文字用（淺色模式加深以維持對比） */
+  --accW: rgba(232,163,61,.12);  /* 極淡底 */
+  --accF: #946827;   /* 填色底（白字用）；深色模式改為亮色配黑字 */
+  --onF:  #FFFFFF;   /* 填色上的文字 */
+
+  --bg:   #FFFFFF;   /* Apple 的頁面白 */
+  --bg2:  #F5F5F7;   /* Apple 的淺灰區塊 */
+  --card: #FFFFFF;
+  --tx:   #1D1D1F;   /* 主文字 */
+  --tx2:  #6E6E73;   /* 次要文字 */
+  --tx3:  #86868B;   /* 說明文字 */
+  --line: #D2D2D7;   /* 分隔線 */
+  --hair: #E8E8ED;   /* 更細的分隔線 */
+  --shadow: 0 2px 6px rgba(0,0,0,.04), 0 12px 34px rgba(0,0,0,.06);
+  --blur: rgba(255,255,255,.94);
+
+  --r:   18px;
+  --r-s: 12px;
+  --r-l: 26px;
+
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+          "Helvetica Neue", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+}
+
+/* 深色主題目前未啟用；要改回跟隨系統時把 isDark() 換回 mq.matches 即可 */
+[data-theme="dark"]{
+  --onF:  #000000;
+  --bg:   #000000;
+  --bg2:  #0C0C0E;
+  --card: #151517;
+  --tx:   #F5F5F7;
+  --tx2:  #A1A1A6;
+  --tx3:  #6E6E73;
+  --line: rgba(255,255,255,.12);
+  --hair: rgba(255,255,255,.07);
+  --shadow: 0 1px 2px rgba(0,0,0,.6), 0 12px 34px rgba(0,0,0,.4);
+  --blur: rgba(6,6,8,.96);
+}
+
+html{
+  -webkit-text-size-adjust:100%;
+  background: var(--bg);
+  min-height:100%;
+  transition: background .5s ease;
+}
+
+body{
+  margin:0;
+  background: var(--bg);
+  color: var(--tx);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+  letter-spacing:-.003em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background .5s ease, color .5s ease;
+}
+
+.num{ font-variant-numeric: tabular-nums; font-feature-settings:"tnum" 1; }
+
+a{ color: var(--accT); text-decoration:none; }
+a:hover{ text-decoration:underline; text-underline-offset:3px; }
+
+.wrap{ max-width:1180px; margin:0 auto; padding:0 40px; }
+.wrap.end{ padding-bottom:120px; }
+
+/* ── 主標 ─────────────────────────────────────────── */
+.hero{ padding:64px 0 24px; max-width:820px; }
+.eyebrow{
+  margin:0 0 16px; font-size:13px; font-weight:600; letter-spacing:.02em;
+  color: var(--accT); transition:color .5s ease;
+  font-variant-numeric: tabular-nums;
+}
+.hero h1{
+  margin:0; font-size:68px; line-height:1.03; font-weight:700;
+  letter-spacing:-.028em;
+}
+.hero .lede{
+  margin:24px 0 0; font-size:22px; line-height:1.45;
+  color: var(--tx2); font-weight:400; letter-spacing:-.012em;
+}
+.hero .stamp{ margin:20px 0 0; font-size:13px; color: var(--tx3); }
+
+/* ── 區段 ─────────────────────────────────────────── */
+.sec{ padding-top:34px; }
+.sec-h{
+  margin:0 0 16px; font-size:13px; font-weight:600;
+  letter-spacing:.01em; color: var(--tx3);
+}
+
+/* ── 航班 ─────────────────────────────────────────── */
+.flights{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.flight{ background: var(--bg2); border-radius: var(--r); padding:26px 26px 24px; transition:background .5s; }
+.flight .lg{ font-size:12px; font-weight:600; color: var(--tx3); letter-spacing:.04em; }
+.flight .rt{ margin-top:14px; font-size:19px; font-weight:500; letter-spacing:-.015em; line-height:1.45; }
+.flight .rt b{ font-weight:700; font-variant-numeric: tabular-nums; }
+.flight .dt{ margin-top:10px; font-size:13.5px; color: var(--tx2); font-variant-numeric: tabular-nums; }
+
+/* ── 日期導覽 ─────────────────────────────────────── */
+.daynav-wrap{
+  margin-top:26px;
+  border-top:1px solid var(--hair);
+  border-bottom:1px solid var(--hair);
+}
+.daynav{
+  max-width:1180px; margin:0 auto; padding:13px 40px;
+  display:flex; flex-wrap:wrap; gap:7px;
+}
+.daynav::-webkit-scrollbar{ display:none; }
+.day-pill{
+  flex:0 0 auto; border:0; background:transparent; cursor:pointer;
+  font-family:inherit; color: var(--tx2);
+  padding:8px 13px; border-radius:100px; white-space:nowrap;
+  font-size:14px; font-weight:500; letter-spacing:-.008em;
+  transition: background .25s, color .25s;
+}
+.day-pill .dd{ font-variant-numeric: tabular-nums; }
+.day-pill .dc{ opacity:.55; margin-left:7px; font-size:13px; }
+.day-pill:hover{ background: var(--hair); color: var(--tx); }
+.day-pill[aria-selected="true"]{ background: var(--accF); color: var(--onF); }
+.day-pill[aria-selected="true"] .dc{ opacity:.7; }
+
+/* ── 版面 ─────────────────────────────────────────── */
+.cols{ display:grid; grid-template-columns: minmax(0,1fr) 348px; gap:60px; padding-top:44px; }
+
+/* ── 當日抬頭 ─────────────────────────────────────── */
+.dayhead{ margin-bottom:8px; }
+.dayhead .kick{
+  font-size:13px; font-weight:600; color: var(--accT);
+  transition:color .5s; font-variant-numeric: tabular-nums;
+}
+.dayhead h2{
+  margin:12px 0 0; font-size:44px; line-height:1.1;
+  font-weight:700; letter-spacing:-.024em;
+}
+
+/* ── 提示 ─────────────────────────────────────────── */
+.notes{ margin-top:26px; display:flex; flex-direction:column; gap:10px; }
+.note{
+  display:grid; grid-template-columns:auto 1fr; gap:14px; align-items:baseline;
+  background: var(--bg2); border-radius: var(--r-s); padding:16px 18px;
+  font-size:14.5px; line-height:1.6; color: var(--tx2);
+  transition:background .5s;
+}
+.note .tag{
+  font-size:11px; font-weight:700; letter-spacing:.03em;
+  color: var(--tx3); white-space:nowrap; padding-top:1px;
+}
+.note.alert{ background: var(--accW); color: var(--tx); }
+.note.alert .tag{ color: var(--accT); }
+
+/* ── 日照 ─────────────────────────────────────────── */
+.light{ margin-top:44px; }
+.light-top{ display:flex; justify-content:space-between; align-items:baseline; margin-bottom:16px; }
+.light-top .lt{ font-size:15px; font-weight:600; letter-spacing:-.01em; }
+.light-top .lr{ font-size:13.5px; color: var(--tx2); font-variant-numeric: tabular-nums; }
+.track{
+  position:relative; height:74px; border-radius: var(--r-s);
+  background: var(--bg2); overflow:hidden; transition:background .5s;
+}
+.band-tw{ position:absolute; top:0; bottom:20px; background: var(--acc); opacity:.16; }
+.band-dy{ position:absolute; top:0; bottom:20px; background: var(--acc); opacity:.36; }
+.band-tick{ position:absolute; top:0; bottom:20px; width:1px; background: var(--tx); opacity:.10; }
+.band-tick.on{ opacity:.22; }
+.band-hr{
+  position:absolute; bottom:4px; transform:translateX(-50%);
+  font-size:10.5px; color: var(--tx3); font-variant-numeric: tabular-nums;
+}
+.band-edge{ position:absolute; top:0; bottom:20px; width:1px; background: var(--tx); opacity:.45; }
+.band-edge b{
+  position:absolute; top:6px; font-size:11px; font-weight:600; white-space:nowrap;
+  color: var(--tx); font-variant-numeric: tabular-nums;
+}
+.band-edge.rise b{ left:7px; } .band-edge.set b{ right:7px; }
+.band-pip{
+  position:absolute; top:26px; width:9px; height:9px; margin-left:-4.5px;
+  border-radius:50%; background: var(--tx); cursor:help;
+}
+.band-pip.twi{ opacity:.42; }
+.band-pip.night{ background:transparent; border:1.5px solid var(--tx); opacity:.34; }
+.light-cap{ margin-top:14px; font-size:13.5px; color: var(--tx2); font-variant-numeric: tabular-nums; }
+
+/* ── 地圖 ─────────────────────────────────────────── */
+.mapwrap{
+  margin-top:44px; border-radius: var(--r); overflow:hidden;
+  background: var(--bg2); transition:background .5s;
+}
+.maptop{
+  display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+  padding:16px 20px; border-bottom:1px solid var(--hair);
+}
+.maptop .mt{ font-size:14.5px; font-weight:600; letter-spacing:-.01em; }
+.maptop .hint{ margin-left:auto; font-size:12px; color: var(--tx3); }
+.mswitch{
+  border:0; background: var(--hair); color: var(--tx2); cursor:pointer;
+  font-family:inherit; font-size:13px; font-weight:500;
+  padding:5px 13px; border-radius:100px; transition:.25s;
+}
+.mswitch.on{ background: var(--accF); color: var(--onF); }
+#map{ max-width:100%; }
+#lmap{ height:430px; width:100%; }
+#lmap.dark-tiles .leaflet-tile-pane{ filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.88); }
+.mapoff{ padding:16px 20px; font-size:13px; line-height:1.65; color: var(--tx2); }
+.mretry{
+  margin-left:8px; border:0; cursor:pointer; font-family:inherit;
+  font-size:13px; font-weight:500; padding:6px 14px; border-radius:100px;
+  background: var(--accF); color: var(--onF);
+}
+.mdiag{
+  margin-top:10px; padding-top:10px; border-top:1px solid var(--hair);
+  font-size:11.5px; color: var(--tx3); word-break:break-word;
+}
+.pin{ display:flex; align-items:center; gap:6px; white-space:nowrap; }
+.pin i{
+  width:11px; height:11px; border-radius:50%; background: var(--acc);
+  border:2px solid #fff; box-shadow:0 1px 4px rgba(0,0,0,.3); flex:0 0 auto;
+}
+.pin.hotel i{ border-radius:3px; width:13px; height:13px; }
+.pin.transit i{ border-radius:2px; transform:rotate(45deg); width:10px; height:10px; }
+.pin span{
+  font-size:12px; font-weight:600; color:#1D1D1F;
+  background:rgba(255,255,255,.9); padding:2px 7px; border-radius:6px;
+  box-shadow:0 1px 3px rgba(0,0,0,.16);
+}
+.leaflet-container{ font-family: var(--sans); background: var(--bg2); }
+.leaflet-popup-content-wrapper{ border-radius:12px; }
+
+/* ── 行程 ─────────────────────────────────────────── */
+.stops{ margin-top:44px; }
+.stop{
+  display:grid; grid-template-columns:78px 1fr; gap:20px;
+  padding:20px 4px; border-top:1px solid var(--hair); align-items:start;
+}
+.stop:first-child{ border-top:0; }
+.stop .when{
+  display:flex; align-items:center; gap:8px;
+  font-size:15px; font-weight:600; color: var(--tx);
+  font-variant-numeric: tabular-nums; padding-top:1px;
+}
+.stop .zone{
+  width:6px; height:6px; border-radius:50%; background: var(--acc); flex:0 0 auto;
+}
+.stop.twi .zone{ opacity:.45; }
+.stop.night .zone{ background:transparent; border:1.5px solid var(--tx3); }
+.stop.twi .when, .stop.night .when{ color: var(--tx2); font-weight:500; }
+.stop .what{ font-size:16.5px; line-height:1.5; letter-spacing:-.01em; }
+.stop .what a{ color:inherit; }
+.stop .what a:hover{ color: var(--accT); text-decoration:none; }
+.stop .sub{ margin-top:6px; font-size:13.5px; line-height:1.6; color: var(--tx2); }
+.stop .mode{
+  display:inline-block; font-size:12px; font-weight:600; color: var(--tx3);
+  margin-right:8px;
+}
+.unsure{ color: var(--accT); font-weight:600; }
+
+/* ── 花費 ─────────────────────────────────────────── */
+.spend{ padding-top:60px; }
+.spend-hero{ display:flex; align-items:flex-end; gap:28px; flex-wrap:wrap; }
+.spend-hero .big{
+  font-size:56px; font-weight:700; letter-spacing:-.028em; line-height:1;
+  font-variant-numeric: tabular-nums;
+}
+.spend-hero .per{ font-size:14.5px; color: var(--tx2); padding-bottom:7px; font-variant-numeric: tabular-nums; }
+.bar{ display:flex; height:8px; border-radius:100px; overflow:hidden; margin-top:28px; background: var(--hair); }
+.bar i{ height:100%; background: var(--acc); }
+.legend{ display:flex; flex-wrap:wrap; gap:20px; margin-top:16px; }
+.legend span{ display:flex; align-items:center; gap:7px; font-size:13px; color: var(--tx2); }
+.legend i{ width:8px; height:8px; border-radius:2px; background: var(--acc); }
+.legend b{ font-weight:600; color: var(--tx); font-variant-numeric: tabular-nums; }
+
+.split{ display:grid; grid-template-columns:1fr 1fr; gap:56px; margin-top:44px; }
+.blk-h{ font-size:13px; font-weight:600; color: var(--tx3); margin-bottom:14px; }
+.who{ display:grid; grid-template-columns:auto 1fr auto; gap:12px; align-items:center; padding:9px 0; font-size:14.5px; }
+.who .wb{ height:5px; border-radius:100px; background: var(--hair); overflow:hidden; }
+.who .wb i{ display:block; height:100%; background: var(--acc); }
+.who .wv{ font-variant-numeric: tabular-nums; color: var(--tx2); font-size:14px; }
+
+.line{ display:grid; grid-template-columns:1fr auto; gap:16px; padding:13px 0; border-top:1px solid var(--hair); align-items:baseline; }
+.line .lb{ font-size:14.5px; line-height:1.45; }
+.line .ln{ margin-top:4px; font-size:12.5px; color: var(--tx3); line-height:1.55; }
+.line .lv{ font-size:14.5px; font-variant-numeric: tabular-nums; white-space:nowrap; }
+.line .lo{ display:block; text-align:right; font-size:12px; color: var(--tx3); margin-top:3px; font-variant-numeric: tabular-nums; }
+.owe{ color: var(--accT); font-weight:600; }
+.tagp{
+  display:inline-block; font-size:11px; font-weight:600; margin-left:8px;
+  padding:1px 8px; border-radius:100px; background: var(--hair); color: var(--tx2);
+}
+.fine{ margin-top:22px; font-size:12.5px; color: var(--tx3); line-height:1.7; }
+
+/* ── 側欄 ─────────────────────────────────────────── */
+.side > section + section{ margin-top:52px; }
+.side h3{ font-size:13px; font-weight:600; color: var(--tx3); margin:0 0 16px; }
+
+.clock{ background: var(--bg2); border-radius: var(--r); padding:24px 22px; transition:background .5s; }
+.clock .today{ font-size:13.5px; color: var(--tx2); font-variant-numeric: tabular-nums; }
+.clock .count{ display:flex; align-items:baseline; gap:9px; margin-top:6px; }
+.clock .count b{ font-size:46px; font-weight:700; letter-spacing:-.03em; line-height:1; color: var(--accT); font-variant-numeric: tabular-nums; transition:color .5s; }
+.clock .count span{ font-size:14px; color: var(--tx2); }
+.next{ margin-top:22px; padding-top:20px; border-top:1px solid var(--line); }
+.next .nl{ font-size:12px; font-weight:600; color: var(--tx3); }
+.next .nt{ margin-top:7px; font-size:15.5px; line-height:1.45; font-weight:500; letter-spacing:-.01em; }
+.next .nd{ margin-top:6px; font-size:13px; color: var(--accT); font-variant-numeric: tabular-nums; transition:color .5s; }
+.soon .nd{ font-weight:600; }
+.qrow{ display:grid; grid-template-columns:52px 1fr auto; gap:10px; padding:10px 0; border-top:1px solid var(--hair); font-size:13.5px; align-items:baseline; }
+.qrow .qd{ color: var(--tx3); font-variant-numeric: tabular-nums; font-size:12.5px; }
+.qrow .qt{ color: var(--tx2); line-height:1.45; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+.qrow .qn{ color: var(--tx3); font-size:12.5px; white-space:nowrap; font-variant-numeric: tabular-nums; }
+.qrow.soon .qn{ color: var(--accT); font-weight:600; }
+.rest{ margin-top:14px; font-size:12.5px; color: var(--tx3); }
+
+.stay{ padding:20px 0; border-top:1px solid var(--hair); }
+.stay:first-of-type{ border-top:0; padding-top:0; }
+.stay .sn{ font-size:16px; font-weight:600; letter-spacing:-.012em; }
+.stay .ss{ margin-top:4px; font-size:13px; color: var(--tx3); }
+.stay .sd{ margin-top:10px; font-size:13.5px; color: var(--tx2); font-variant-numeric: tabular-nums; }
+.stay .sp{ margin-top:3px; font-size:13.5px; font-variant-numeric: tabular-nums; }
+.stay .st{ display:inline-block; margin-top:10px; font-size:12px; font-weight:600; padding:3px 10px; border-radius:100px; background: var(--hair); color: var(--tx2); }
+.stay .st.open{ background: var(--accW); color: var(--accT); }
+.stay .saddr{ margin-top:12px; font-size:12.5px; color: var(--tx3); line-height:1.55; }
+.stay ul{ margin:12px 0 0; padding-left:16px; }
+.stay li{ font-size:13px; color: var(--tx2); line-height:1.65; }
+
+.orow{ display:grid; grid-template-columns:auto 1fr; gap:14px; padding:11px 0; border-top:1px solid var(--hair); cursor:pointer; align-items:baseline; }
+.orow:first-child{ border-top:0; }
+.orow .od{ font-size:13px; color: var(--tx3); font-variant-numeric: tabular-nums; white-space:nowrap; }
+.orow .ot{ font-size:14px; line-height:1.45; }
+.orow:hover .ot{ color: var(--accT); }
+.orow.on .ot{ font-weight:600; }
+.orow.on .od{ color: var(--accT); font-weight:600; }
+
+.todo{ display:grid; grid-template-columns:22px 1fr; gap:12px; padding:14px 0; border-top:1px solid var(--hair); align-items:start; }
+.todo:first-child{ border-top:0; }
+.todo input{
+  appearance:none; -webkit-appearance:none; margin:2px 0 0; cursor:pointer;
+  width:20px; height:20px; border-radius:50%; border:1.5px solid var(--tx3);
+  background:transparent; transition:.2s; flex:0 0 auto;
+}
+.todo input:checked{ background: var(--accF); border-color: var(--accF); }
+.todo input:checked::after{
+  content:""; display:block; width:5px; height:9px; margin:2.5px auto 0;
+  border:solid var(--onF); border-width:0 2px 2px 0; transform:rotate(45deg);
+}
+.todo label{ cursor:pointer; font-size:14.5px; line-height:1.5; letter-spacing:-.008em; }
+.todo .idx{ font-size:12px; color: var(--tx3); margin-right:8px; font-variant-numeric: tabular-nums; }
+.todo .t-note{ margin-top:6px; font-size:12.5px; color: var(--tx3); line-height:1.6; }
+.todo .due{ color: var(--accT); font-weight:600; font-variant-numeric: tabular-nums; }
+.todo.done label{ color: var(--tx3); text-decoration:line-through; text-decoration-color: var(--line); }
+.todo.done .t-note{ opacity:.6; }
+.tcount{ margin-top:16px; font-size:12.5px; color: var(--tx3); font-variant-numeric: tabular-nums; }
+
+/* ── 頁尾 ─────────────────────────────────────────── */
+.foot{ margin-top:72px; padding-top:28px; border-top:1px solid var(--hair); font-size:12.5px; color: var(--tx3); line-height:1.8; }
+
+/* ── 版面切換 ─────────────────────────────────────── */
+.seg{
+  position:fixed; right:22px; bottom:22px; z-index:900; display:flex; gap:2px;
+  padding:3px; border-radius:100px; background: var(--blur);
+  border:1px solid var(--line); box-shadow: var(--shadow);
+}
+.seg b{
+  font-size:13px; font-weight:500; padding:7px 16px; border-radius:100px;
+  cursor:pointer; color: var(--tx2); transition:.25s; -webkit-tap-highlight-color:transparent;
+}
+.seg b.on{ background: var(--accF); color: var(--onF); }
+
+/* ── 手機 ─────────────────────────────────────────── */
+body.m .wrap{ padding:0 22px; }
+body.m .wrap.end{ padding-bottom:96px; }
+body.m .hero{ padding:38px 0 20px; }
+body.m .hero h1{ font-size:38px; letter-spacing:-.022em; }
+body.m .hero .lede{ font-size:17px; margin-top:16px; }
+body.m .sec{ padding-top:28px; }
+body.m .flights{ grid-template-columns:1fr; }
+body.m .flight{ padding:20px; }
+body.m .flight .rt{ font-size:17px; }
+body.m .daynav{ padding:11px 22px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; }
+body.m .daynav-wrap{ margin-top:24px; }
+body.m .cols{ grid-template-columns:1fr; gap:0; padding-top:32px; }
+body.m .dayhead h2{ font-size:30px; }
+body.m .light, body.m .mapwrap, body.m .stops{ margin-top:32px; }
+body.m .track{ height:62px; }
+body.m #lmap{ height:280px; }
+body.m .stop{ grid-template-columns:66px 1fr; gap:14px; padding:16px 2px; }
+body.m .stop .what{ font-size:15.5px; }
+body.m .spend{ padding-top:44px; }
+body.m .spend-hero .big{ font-size:40px; }
+body.m .split{ grid-template-columns:1fr; gap:36px; margin-top:32px; }
+body.m .side{ margin-top:60px; }
+body.m .side > section + section{ margin-top:44px; }
+body.m .seg{ right:16px; bottom:16px; }
+html.phone body.d .seg{ transform:scale(2.6); transform-origin:100% 100%; }
+
+@media (prefers-reduced-motion: reduce){ *{ transition:none !important; } }
+</style>
+
+<div class="seg" id="seg"><b data-v="m">手機</b><b data-v="d">電腦</b></div>
+
+<div class="wrap">
+
+  <header class="hero">
+    <p class="eyebrow" id="m-rng"></p>
+    <h1 id="m-title"></h1>
+    <p class="lede" id="m-sub"></p>
+    <p class="stamp" id="m-stamp"></p>
+  </header>
+
+</div>
+
+<div class="daynav-wrap">
+  <div class="daynav" id="daynav" role="tablist"></div>
+</div>
+
+<div class="wrap end">
+  <div class="cols">
+    <main>
+      <div class="dayhead">
+        <div class="kick" id="d-kick"></div>
+        <h2 id="d-title"></h2>
+      </div>
+
+      <div class="notes" id="d-notes"></div>
+
+      <section class="light">
+        <div class="light-top">
+          <span class="lt">日照</span>
+          <span class="lr" id="l-range"></span>
+        </div>
+        <div class="track" id="track"></div>
+        <div class="light-cap" id="l-cap"></div>
+      </section>
+
+      <section class="mapwrap">
+        <div class="maptop">
+          <span class="mt" id="map-name"></span>
+          <span class="hint">點標記可開 Google Maps</span>
+        </div>
+        <div id="map"></div>
+      </section>
+
+      <section class="stops" id="stops"></section>
+
+      <section class="spend">
+        <h2 class="sec-h">花費</h2>
+        <div id="spend"></div>
+      </section>
+    </main>
+
+    <aside class="side">
+      <section><h3>提醒</h3><div id="clock"></div></section>
+      <section><h3>住宿</h3><div id="stays"></div></section>
+      <section><h3>行程總表</h3><div id="overview"></div></section>
+      <section><h3>待辦</h3><div id="todos"></div></section>
+    </aside>
+  </div>
+
+  <section class="sec">
+    <h2 class="sec-h">航班</h2>
+    <div class="flights" id="flights"></div>
+  </section>
+
+  <div class="foot" id="foot"></div>
+</div>
+
+<script>
+/* ═══ 引擎 — 內容全部來自最上方的 TRIP-DATA ═══ */
+const D = JSON.parse(document.getElementById('TRIP-DATA').textContent);
+
+const MOVE = { walk:'步行', metro:'地鐵', tram:'電車', train:'火車', bus:'巴士',
+  van:'小巴', ferry:'渡船', funi:'纜車', plane:'飛機', wait:'等候' };
+const KIND = { alert:'務必', warn:'注意', info:'參考' };
+const ZN   = { sun:'白天', twi:'曙暮光', night:'天黑' };
+const CAT  = { flight:'機票', stay:'住宿', move:'城際交通', play:'門票活動', food:'餐飲', misc:'其他' };
+const CST  = { paid:'已付', booked:'已訂未付', pending:'待付' };
+const CSYM = { TWD:'NT$', EUR:'€', CZK:'CZK ' };
+const TWI  = 0.62;          /* 民用曙暮光約 37 分鐘 */
+const DAYMS = 864e5;
+const DOW  = ['日','一','二','三','四','五','六'];
+
+let cur = 0, LMAP = null, tilesOK = null, mapWhy = '', viewPref = null;
+
+const store = {
+  async get(k){ try { const r = await window.storage.get(k); return r ? JSON.parse(r.value) : null; }
+    catch { return null; } },
+  async set(k,v){ try { await window.storage.set(k, JSON.stringify(v)); } catch {} }
+};
+
+const hm = h => String(Math.floor(h)).padStart(2,'0') + ':' + String(Math.round((h%1)*60)).padStart(2,'0');
+const toH = t => { const [a,b] = t.split(':').map(Number); return a + b/60; };
+const nt = n => 'NT$' + Math.round(n).toLocaleString('en-US');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function gm(o){
+  const base = 'https://www.google.com/maps/search/?api=1&query=';
+  if (o && o.gid) return base + encodeURIComponent(o.name || o.nm || '') + '&query_place_id=' + o.gid;
+  if (o && (o.name || o.nm)){
+    const c = D.cities[o.city];
+    return base + encodeURIComponent((o.name || o.nm) + (c ? ' ' + c.en : ''));
+  }
+  return base + (o ? o.lat + ',' + o.lng : '');
+}
+
+/* ── 主題 ───────────────────────────────────────── */
+const mq = window.matchMedia('(prefers-color-scheme: dark)');
+const isDark = () => false;   /* 固定淺色（Apple 白）；改成 mq.matches 就會跟隨系統 */
+
+/* 依明暗調整城市主色：淺色模式壓深以維持文字對比，深色模式提亮 */
+function tune(hex, dark){
+  const n = parseInt(hex.slice(1), 16);
+  let r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+  const f = dark ? 1.06 : 0.64;
+  const mix = dark ? 255 : 0;
+  r = Math.round(Math.min(255, r * f + (mix ? (255 - r) * .04 : 0)));
+  g = Math.round(Math.min(255, g * f + (mix ? (255 - g) * .04 : 0)));
+  b = Math.round(Math.min(255, b * f + (mix ? (255 - b) * .04 : 0)));
+  return '#' + [r,g,b].map(v => v.toString(16).padStart(2,'0')).join('');
+}
+
+function setAccent(cityKey){
+  const c = D.cities[cityKey]; if (!c) return;
+  const dark = isDark();
+  const rgb = parseInt(c.acc.slice(1), 16);
+  const r = rgb >> 16, g = (rgb >> 8) & 255, b = rgb & 255;
+  const s = document.documentElement.style;
+  s.setProperty('--acc',  c.acc);
+  s.setProperty('--accT', tune(c.acc, dark));
+  s.setProperty('--accW', `rgba(${r},${g},${b},${dark ? .13 : .10})`);
+  s.setProperty('--accF', dark ? c.acc : tune(c.acc, false));
+}
+
+function applyTheme(){
+  document.documentElement.setAttribute('data-theme', isDark() ? 'dark' : 'light');
+  setAccent(D.days[cur].city);
+  if (LMAP){ tilesOK = null; render(cur); }
+}
+
+/* ── 主標與固定區塊 ─────────────────────────────── */
+function paintStatic(){
+  document.getElementById('m-title').textContent = D.meta.title;
+  document.getElementById('m-sub').textContent   = D.meta.subtitle;
+  document.getElementById('m-rng').textContent   = D.meta.range + ' · ' + D.meta.people + ' 人';
+  document.getElementById('m-stamp').textContent = '更新 ' + D.meta.updated;
+
+  document.getElementById('flights').innerHTML = D.flights.map(f => `
+    <div class="flight">
+      <div class="lg">${esc(f.leg)} · ${esc(f.code)}</div>
+      <div class="rt"><b>${esc(f.dep)}</b> ${esc(f.from)} → <b>${esc(f.arr)}</b> ${esc(f.to)}</div>
+      <div class="dt">${esc(f.dur)} · ${esc(f.via)}</div>
+    </div>`).join('');
+
+  /* 城市名只在換城市的那一天顯示，避免整排重複 */
+  document.getElementById('daynav').innerHTML = D.days.map((d,i) => {
+    const first = i === 0 || D.days[i-1].city !== d.city;
+    return `<button class="day-pill" data-i="${i}" role="tab" aria-selected="${i===0}">
+      <span class="dd">${esc(d.date)}</span>${first ? `<span class="dc">${esc(D.cities[d.city].name)}</span>` : ''}
+    </button>`;
+  }).join('');
+
+  document.getElementById('overview').innerHTML = D.days.map((d,i) => `
+    <div class="orow" data-i="${i}">
+      <span class="od">${esc(d.date)} ${esc(d.dow)}</span>
+      <span class="ot">${esc(d.title)}</span>
+    </div>`).join('');
+
+  document.getElementById('foot').innerHTML =
+    `${esc(D.meta.title)} · ${esc(D.meta.range)}<br>` +
+    `資料區位於檔案最上方的 TRIP-DATA，更新只需改動該區塊。`;
+
+  document.querySelectorAll('.day-pill').forEach(b =>
+    b.addEventListener('click', () => render(+b.dataset.i)));
+  document.querySelectorAll('.orow').forEach(b =>
+    b.addEventListener('click', () => render(+b.dataset.i)));
+}
+
+/* ── 當天住宿 ───────────────────────────────────── */
+function paintStay(day){
+  const h = D.hotels[day.hotel];
+  const host = document.getElementById('stays');
+  if (!h){ host.innerHTML = '<div class="rest">這一晚在移動中。</div>'; return; }
+  host.innerHTML = `
+    <div class="stay">
+      <div class="sn"><a href="${gm(h)}" target="_blank" rel="noopener">${esc(h.name)}</a></div>
+      <div class="ss">${esc(h.sub || '')}</div>
+      <div class="sd">${esc(h.nights)}</div>
+      <div class="sp">${esc(h.price)}</div>
+      <span class="st ${h.statusKind === 'free' ? 'open' : ''}">${esc(h.status)}</span>
+      ${h.notes && h.notes.length ? `<ul>${h.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
+      <div class="saddr">${esc(h.addr || '')}</div>
+    </div>`;
+}
+
+/* ── 日照分區 ───────────────────────────────────── */
+function zone(h, sun){
+  const [rise, set] = sun;
+  if (h >= rise && h <= set) return 'sun';
+  if (h >= rise - TWI && h <= set + TWI) return 'twi';
+  return 'night';
+}
+const stopH = t => { let h = toH(t); return h < 5 ? h + 24 : h; };
+
+function drawBand(day){
+  const S = 6, E = 25, span = E - S;
+  const [rise, set] = day.sun;
+  const pct = h => ((h - S) / span) * 100;
+  let g = '';
+
+  g += `<div class="band-tw" style="left:${pct(rise-TWI)}%;width:${pct(rise)-pct(rise-TWI)}%"></div>`;
+  g += `<div class="band-tw" style="left:${pct(set)}%;width:${pct(set+TWI)-pct(set)}%"></div>`;
+  g += `<div class="band-dy" style="left:${pct(rise)}%;width:${pct(set)-pct(rise)}%"></div>`;
+
+  for (let h = 6; h <= 25; h++){
+    const major = h % 2 === 0;
+    g += `<div class="band-tick ${major?'on':''}" style="left:${pct(h)}%"></div>`;
+    if (major) g += `<div class="band-hr" style="left:${pct(h)}%">${String(h%24).padStart(2,'0')}</div>`;
+  }
+  g += `<div class="band-edge rise" style="left:${pct(rise)}%"><b>${hm(rise)}</b></div>`;
+  g += `<div class="band-edge set" style="left:${pct(set)}%"><b>${hm(set)}</b></div>`;
+
+  day.stops.forEach(s => {
+    const h = stopH(s.t);
+    if (h < S || h > E) return;
+    g += `<div class="band-pip ${zone(h, day.sun)}" style="left:${pct(h)}%"
+      title="${esc(s.t)} ${esc(s.label)}"></div>`;
+  });
+  document.getElementById('track').innerHTML = g;
+
+  document.getElementById('l-range').textContent = `${hm(rise)} 日出 · ${hm(set)} 日落`;
+  const n = z => day.stops.filter(s => zone(stopH(s.t), day.sun) === z).length;
+  document.getElementById('l-cap').textContent =
+    `${(set-rise).toFixed(1)} 小時 · 白天 ${n('sun')} 個行程點 · 曙暮光 ${n('twi')} · 天黑後 ${n('night')}`;
+}
+
+/* ── 地圖 ───────────────────────────────────────── */
+function collectPoints(day, city){
+  const c = city || day.city;
+  const h = D.hotels[day.hotel], pts = [], seen = new Set();
+  if (h && h.city === c) pts.push({ ...h, isHotel:true, nm:h.name });
+  day.stops.forEach(s => {
+    if (!s.p || seen.has(s.p)) return;
+    const p = D.places[s.p];
+    if (!p || p.city !== c || p.offmap) return;
+    seen.add(s.p); pts.push({ ...p, nm:p.name, t:s.t, isTransit:p.kind === 'transit' });
+  });
+  return pts;
+}
+
+function dayCities(day){
+  const out = [];
+  day.stops.forEach(s => {
+    const p = s.p && D.places[s.p];
+    if (p && !p.offmap && !out.includes(p.city)) out.push(p.city);
+  });
+  if (!out.includes(day.city)) out.push(day.city);
+  return out;
+}
+
+function drawMap(day, city){
+  const list = dayCities(day);
+  const cc = city && list.includes(city) ? city : day.city;
+  const host = document.getElementById('map');
+
+  document.getElementById('map-name').innerHTML = list.length > 1
+    ? list.map(k => `<button class="mswitch ${k===cc?'on':''}" data-c="${k}">${esc(D.cities[k].name)}</button>`).join('')
+    : esc(D.cities[cc].name);
+  if (list.length > 1)
+    document.querySelectorAll('.mswitch').forEach(b =>
+      b.addEventListener('click', () => drawMap(day, b.dataset.c)));
+
+  const pts = collectPoints(day, cc);
+  const acc = getComputedStyle(document.documentElement).getPropertyValue('--acc').trim() || D.cities[cc].acc;
+
+  if (location.protocol === 'about:' && tilesOK === null){
+    drawSchematic(day, pts, 'Claude App 的預覽視窗載入不了地圖，用手機瀏覽器開網站版就會顯示完整地圖'); return; }
+  if (typeof L === 'undefined'){ drawSchematic(day, pts, 'Leaflet 函式庫沒有載入'); return; }
+  if (tilesOK === false){ drawSchematic(day, pts, mapWhy); return; }
+
+  if (LMAP){ try { LMAP.remove(); } catch {} LMAP = null; }
+  host.innerHTML = '<div id="lmap"></div>';
+
+  try {
+    const onPhone = document.body.classList.contains('m');
+    LMAP = L.map('lmap', {
+      scrollWheelZoom:false, attributionControl:true, zoomControl:true,
+      touchZoom:true, dragging:!onPhone, tap:false
+    });
+    if (onPhone){
+      const el = LMAP.getContainer();
+      el.addEventListener('touchstart', e => { if (e.touches.length >= 2) LMAP.dragging.enable(); }, {passive:true});
+      el.addEventListener('touchend',   e => { if (e.touches.length <  2) LMAP.dragging.disable(); }, {passive:true});
+    }
+
+    const dark = isDark();
+    /* CARTO 要 API key、OSM 官方圖磚會擋沒帶來源網址的請求（回傳 403「Access blocked」圖片、不算錯誤），
+       所以改用 Esri 街道圖為主，OSM 法國站備援；深色模式用濾鏡反轉 */
+    document.getElementById('lmap').classList.toggle('dark-tiles', dark);
+    const SRC = [
+      { url:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
+        opt:{ maxZoom:19, attribution:'Tiles © Esri · HERE · Garmin · © OpenStreetMap' } },
+      { url:'https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png',
+        opt:{ maxZoom:19, subdomains:'abc', attribution:'© OpenStreetMap France' } }
+    ];
+
+    let loaded = false, at = 0;
+    const tryTiles = () => {
+      const s = SRC[at];
+      const tl = L.tileLayer(s.url, s.opt);
+      let errs = 0, dead = false;
+      const bail = () => {
+        if (loaded || dead) return;
+        dead = true;
+        try { LMAP.removeLayer(tl); } catch {}
+        if (++at < SRC.length) tryTiles();
+        else { tilesOK = false;
+          drawSchematic(day, pts, `圖磚載入失敗 · 已試 ${SRC.length} 個來源 · 錯誤 ${errs} 次`); }
+      };
+      tl.on('tileload',  () => { loaded = true; tilesOK = true; });
+      tl.on('tileerror', () => { errs++; if (errs >= 8) bail(); });
+      tl.addTo(LMAP);
+      setTimeout(bail, 12000);
+    };
+    tryTiles();
+
+    const line = [];
+    pts.forEach(p => {
+      line.push([p.lat, p.lng]);
+      const cls = p.isHotel ? 'hotel' : p.isTransit ? 'transit' : '';
+      const col = p.isTransit ? 'var(--tx2)' : acc;
+      L.marker([p.lat, p.lng], { icon: L.divIcon({
+        className:'', iconSize:[0,0], iconAnchor:[6,6],
+        html:`<div class="pin ${cls}"><i style="background:${col}"></i><span>${esc(p.nm)}</span></div>` })
+      }).addTo(LMAP).bindPopup(
+        `<b>${esc(p.nm)}</b>${p.hours ? '<br>' + esc(p.hours) : ''}<br>
+         <a href="${gm(p)}" target="_blank" rel="noopener">在 Google Maps 開啟 ↗</a>`);
+    });
+
+    for (let i = 1; i < pts.length; i++){
+      const a = pts[i-1], b = pts[i], toTransit = a.isTransit || b.isTransit;
+      L.polyline([[a.lat,a.lng],[b.lat,b.lng]], toTransit
+        ? { color:'#8E8E93', weight:3, opacity:.85 }
+        : { color:acc, weight:3, opacity:.8, dashArray:'6 7' }).addTo(LMAP);
+    }
+    const core = fitPoints(pts);
+    const fit = () => {
+      if (core.length) LMAP.fitBounds(L.latLngBounds(core.map(p => [p.lat, p.lng])),
+        { paddingTopLeft:[28, 28], paddingBottomRight:[onPhone ? 120 : 170, 40], maxZoom:16 });
+      if (core.length === 1) LMAP.setZoom(15);
+    };
+    fit();
+    LMAP.on('zoomend moveend', declutter);
+    /* 版面在手機上會晚一點才排好，量完實際大小再框一次，飯店才不會跑出畫面 */
+    setTimeout(() => { try { if (!LMAP) return; LMAP.invalidateSize(); fit(); declutter(); } catch {} }, 350);
+  } catch(e){
+    tilesOK = false; drawSchematic(day, pts, '地圖初始化例外：' + (e && e.message));
+  }
+}
+
+/* 地圖範圍只框市區行程點；機場、車站在外圍時不把整張圖拉遠 */
+function fitPoints(pts){
+  const core = pts.filter(p => !p.isTransit);
+  return core.length >= 2 ? core : pts;
+}
+
+/* 標籤互相重疊時，先出現的（飯店、較早的行程）優先，後面的先藏起來；放大或點標記仍看得到 */
+function declutter(){
+  const spans = [...document.querySelectorAll('#lmap .pin span')];
+  spans.forEach(s => { s.style.visibility = 'visible'; });
+  const placed = [];
+  spans.forEach(s => {
+    const r = s.getBoundingClientRect();
+    if (!r.width) return;
+    const hit = placed.some(q => !(r.right < q.left - 4 || r.left > q.right + 4 || r.bottom < q.top - 2 || r.top > q.bottom + 2));
+    if (hit) s.style.visibility = 'hidden'; else placed.push(r);
+  });
+}
+
+function drawSchematic(day, pts, why){
+  mapWhy = why || mapWhy;
+  const host = document.getElementById('map');
+  if (!pts.length){ host.innerHTML = '<div class="mapoff">這一天沒有可標示的地點。</div>'; return; }
+
+  const W = 700, H = 300, P = 60;
+  const core = fitPoints(pts);
+  const la = core.map(p => p.lat), ln = core.map(p => p.lng);
+  const laS = Math.min(...la), laE = Math.max(...la), lnS = Math.min(...ln), lnE = Math.max(...ln);
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+  const X = v => clamp(lnE === lnS ? W/2 : P + (v - lnS)/(lnE - lnS) * (W - P*2), 12, W - 12);
+  const Y = v => clamp(laE === laS ? H/2 : H - P - (v - laS)/(laE - laS) * (H - P*2), 12, H - 12);
+  const acc = getComputedStyle(document.documentElement).getPropertyValue('--acc').trim();
+  const tx  = getComputedStyle(document.documentElement).getPropertyValue('--tx2').trim();
+
+  let g = `<svg viewBox="0 0 ${W} ${H}" width="100%" preserveAspectRatio="xMidYMid meet"
+    style="display:block;width:100%;height:auto" xmlns="http://www.w3.org/2000/svg"
+    role="img" aria-label="當日地點相對位置">`;
+  for (let i = 1; i < pts.length; i++)
+    g += `<line x1="${X(pts[i-1].lng)}" y1="${Y(pts[i-1].lat)}" x2="${X(pts[i].lng)}" y2="${Y(pts[i].lat)}"
+      stroke="${pts[i-1].isTransit || pts[i].isTransit ? '#8E8E93' : acc}" stroke-width="2"
+      stroke-dasharray="${pts[i-1].isTransit || pts[i].isTransit ? '' : '5 6'}" opacity=".8"/>`;
+  const boxes = [];
+  const textW = t => [...t].reduce((w, ch) => w + (ch.charCodeAt(0) > 0x2E80 ? 12 : 6.6), 0);
+  pts.forEach(p => {
+    const x = X(p.lng), y = Y(p.lat), flip = x > W * .62, w = textW(p.nm);
+    const x0 = flip ? x - 13 - w : x + 13;
+    let ty = y + 4;
+    for (const dy of [0, 16, -16, 32, -32, 48, -48]){
+      const b = { l:x0, r:x0 + w, t:y + 4 + dy - 12, btm:y + 4 + dy + 3 };
+      if (!boxes.some(q => !(b.r < q.l || b.l > q.r || b.btm < q.t || b.t > q.btm))){ ty = y + 4 + dy; boxes.push(b); break; }
+    }
+    g += `<a href="${gm(p)}" target="_blank" rel="noopener">
+      <circle cx="${x}" cy="${y}" r="${p.isHotel ? 8 : 6}" fill="${p.isTransit ? '#8E8E93' : acc}"/>
+      <text x="${flip ? x-13 : x+13}" y="${ty}" fill="${tx}" font-size="12"
+        font-family="-apple-system,system-ui,sans-serif" text-anchor="${flip?'end':'start'}">${esc(p.nm)}</text></a>`;
+  });
+  g += `</svg>`;
+
+  host.innerHTML = g + `<div class="mapoff">簡易示意圖：只有相對位置。點地點可開 Google Maps 導航。
+    <button class="mretry" id="mretry">重新載入</button>
+    <div class="mdiag">${esc(mapWhy || '地圖暫時載入失敗')}</div></div>`;
+  const rb = document.getElementById('mretry');
+  if (rb) rb.addEventListener('click', () => { tilesOK = null; mapWhy = ''; render(cur); });
+}
+
+/* ── 當日 ───────────────────────────────────────── */
+function render(i){
+  cur = i;
+  const day = D.days[i];
+  setAccent(day.city);
+
+  document.querySelectorAll('.day-pill').forEach(b =>
+    b.setAttribute('aria-selected', +b.dataset.i === i));
+  document.querySelectorAll('.orow').forEach(b =>
+    b.classList.toggle('on', +b.dataset.i === i));
+
+  document.getElementById('d-kick').textContent =
+    `${day.date} 星期${day.dow} · ${D.cities[day.city].name}`;
+  document.getElementById('d-title').textContent = day.title;
+
+  document.getElementById('d-notes').innerHTML = (day.alerts || []).map(a => `
+    <div class="note ${a.kind}"><span class="tag">${KIND[a.kind] || ''}</span><span>${esc(a.text)}</span></div>`).join('');
+
+  paintStay(day);
+  drawBand(day);
+  drawMap(day);
+
+  document.getElementById('stops').innerHTML = day.stops.map(s => {
+    const p = s.p ? D.places[s.p] : null;
+    const bits = [];
+    if (s.min) bits.push(`<span class="mode">${MOVE[s.move] || ''} ${s.min} 分</span>`);
+    if (p && p.hours) bits.push(esc(p.hours) + (p.verify ? ' <span class="unsure">未查證</span>' : ''));
+    const z = zone(stopH(s.t), day.sun);
+    return `<div class="stop ${z}" title="${ZN[z]}">
+      <div class="when"><span class="zone"></span>${esc(s.t)}</div>
+      <div>
+        <div class="what">${p ? `<a href="${gm(p)}" target="_blank" rel="noopener">${esc(s.label)}</a>` : esc(s.label)}</div>
+        ${bits.length ? `<div class="sub">${bits.join(' · ')}</div>` : ''}
+        ${s.note ? `<div class="sub">${esc(s.note)}</div>` : ''}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+/* ── 花費 ───────────────────────────────────────── */
+const toTWD = it => Math.round(it.amt * (D.meta.fx[it.cur] || 1));
+
+function allCosts(){
+  const stay = Object.entries(D.hotels).filter(([,h]) => h.amt).map(([k,h]) => ({
+    id:'h:'+k, cat:'stay', label:h.name, amt:h.amt, cur:h.cur || 'TWD',
+    status:h.costStatus || 'booked', by:h.by, note:h.nights
+  }));
+  return [...(D.costs || []), ...stay];
+}
+
+function paintSpend(){
+  const items = allCosts(), host = document.getElementById('spend');
+  if (!items.length){ host.innerHTML = '<div class="fine">尚未登錄任何花費。</div>'; return; }
+
+  const total = items.reduce((s,it) => s + toTWD(it), 0);
+  const paid  = items.filter(it => it.status === 'paid').reduce((s,it) => s + toTWD(it), 0);
+  const keys  = Object.keys(CAT).filter(k => items.some(it => it.cat === k));
+  const sub   = k => items.filter(it => it.cat === k).reduce((s,it) => s + toTWD(it), 0);
+  const ord   = [...keys].sort((a,b) => sub(b) - sub(a));
+  const alpha = [1, .80, .63, .49, .37, .27];
+
+  let g = `<div class="spend-hero">
+    <div class="big">${nt(total)}</div>
+    <div class="per">${D.meta.people} 人合計 · 每人約 ${nt(total / D.meta.people)}</div>
+  </div>
+  <div class="bar">${ord.map((k,n) =>
+    `<i style="width:${(sub(k)/total*100).toFixed(2)}%;opacity:${alpha[n] ?? .15}"></i>`).join('')}</div>
+  <div class="legend">${ord.map((k,n) =>
+    `<span><i style="opacity:${alpha[n] ?? .15}"></i>${CAT[k]} <b>${nt(sub(k))}</b></span>`).join('')}</div>`;
+
+  const open_ = items.filter(it => !it.settled);
+  const settledSum = items.filter(it => it.settled).reduce((s,it) => s + toTWD(it), 0);
+  const payers = [...new Set(open_.map(it => it.by).filter(Boolean))]
+    .map(w => ({ w, v: open_.filter(it => it.by === w).reduce((s,it) => s + toTWD(it), 0) }))
+    .sort((a,b) => b.v - a.v);
+
+  g += `<div class="split"><div>
+    <div class="blk-h">已付 ${nt(paid)} · 尚待支付 <span class="owe">${nt(total-paid)}</span></div>`;
+  payers.forEach(p => {
+    g += `<div class="who"><span>${esc(p.w)}</span>
+      <span class="wb"><i style="width:${(p.v/total*100).toFixed(1)}%"></i></span>
+      <span class="wv">${nt(p.v)}</span></div>`;
+  });
+  if (settledSum) g += `<div class="fine">已結清 ${nt(settledSum)}（不計入上方代墊）</div>`;
+  const fx = Object.entries(D.meta.fx).filter(([c]) => c !== 'TWD').map(([c,r]) => `1 ${c} = ${r}`).join(' · ');
+  g += `<div class="fine">換算匯率 ${fx}，可在 meta.fx 調整。</div></div><div>`;
+
+  ord.forEach(k => {
+    g += `<div class="blk-h" style="margin-top:8px">${CAT[k]}</div>`;
+    items.filter(it => it.cat === k).forEach(it => {
+      const orig = it.cur === 'TWD' ? '' :
+        `<span class="lo">${CSYM[it.cur] || it.cur + ' '}${it.amt.toLocaleString('en-US')}</span>`;
+      g += `<div class="line">
+        <span class="lb">${esc(it.label)}
+          ${it.by ? `<span class="tagp">${esc(it.by)}</span>` : ''}
+          ${it.settled ? `<span class="tagp">已結清</span>` : ''}
+          ${it.status !== 'paid' ? `<span class="tagp owe">${CST[it.status]}</span>` : ''}
+          ${it.note ? `<div class="ln">${esc(it.note)}</div>` : ''}</span>
+        <span class="lv">${nt(toTWD(it))}${orig}</span></div>`;
+    });
+  });
+  g += `</div></div>`;
+  host.innerHTML = g;
+}
+
+/* ── 提醒 ───────────────────────────────────────── */
+const pDate = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+
+function paintClock(){
+  const n = new Date();
+  const today = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+  const diff = d => Math.round((pDate(d) - today) / DAYMS);
+  const dep = diff(D.meta.depart), back = diff(D.meta.back);
+  const trip = dep <= 0 && back >= 0;
+
+  const items = D.todos.filter(t => t.due && !t.done)
+    .map(t => ({ ...t, d: diff(t.due) })).sort((a,b) => a.d - b.d);
+
+  let g = `<div class="clock">
+    <div class="today">${today.getFullYear()}年${today.getMonth()+1}月${today.getDate()}日 星期${DOW[today.getDay()]}</div>
+    <div class="count">${trip ? '<b>旅程中</b>'
+      : dep > 0 ? `<b>${dep}</b><span>天後出發</span>`
+                : `<b>${Math.abs(back)}</b><span>天前回國</span>`}</div>`;
+
+  if (items.length){
+    const x = items[0];
+    g += `<div class="next ${x.d <= 7 ? 'soon' : ''}">
+      <div class="nl">下一件事</div>
+      <div class="nt">${esc(x.task)}</div>
+      <div class="nd">${x.due.slice(5).replace('-','/')} · ${
+        x.d < 0 ? `已逾期 ${-x.d} 天` : x.d === 0 ? '就是今天' : `還有 ${x.d} 天`}</div>
+    </div>`;
+    g += items.slice(1,6).map(t => `
+      <div class="qrow ${t.d <= 7 ? 'soon' : ''}">
+        <span class="qd">${t.due.slice(5).replace('-','/')}</span>
+        <span class="qt">${esc(t.task)}</span>
+        <span class="qn">${t.d < 0 ? '逾期' : t.d + ' 天'}</span>
+      </div>`).join('');
+    const un = D.todos.filter(t => !t.due && !t.done).length;
+    if (un) g += `<div class="rest">另有 ${un} 項沒有排定日期</div>`;
+  } else {
+    g += `<div class="rest">沒有排定日期的待辦了。</div>`;
+  }
+  document.getElementById('clock').innerHTML = g + `</div>`;
+}
+
+/* ── 待辦 ───────────────────────────────────────── */
+function paintTodos(){
+  document.getElementById('todos').innerHTML = D.todos.map((t,i) => `
+    <div class="todo ${t.done ? 'done' : ''}">
+      <input type="checkbox" id="${t.id}" ${t.done ? 'checked' : ''}>
+      <label for="${t.id}"><span class="idx">${String(i+1).padStart(2,'0')}</span>${esc(t.task)}
+        <div class="t-note">${t.due ? `<span class="due">${t.due.slice(5).replace('-','/')}</span> · ` : ''}${esc(t.when)}</div>
+      </label>
+    </div>`).join('')
+    + `<div class="tcount">共 ${D.todos.length} 項 · 已完成 ${D.todos.filter(t => t.done).length} 項</div>`;
+
+  document.querySelectorAll('.todo input').forEach(cb =>
+    cb.addEventListener('change', async e => {
+      const t = D.todos.find(x => x.id === e.target.id);
+      t.done = e.target.checked;
+      await store.set('todos', D.todos.filter(x => x.done).map(x => x.id));
+      paintTodos(); paintClock();
+    }));
+}
+
+
+
+/* ── 手機／電腦 ─────────────────────────────────── */
+const VP = document.querySelector('meta[name=viewport]');
+
+function setView(v, save){
+  document.body.className = v;
+  VP.setAttribute('content', v === 'd'
+    ? 'width=1240, initial-scale=0.32, minimum-scale=0.2, maximum-scale=5, user-scalable=yes'
+    : 'width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes');
+  document.querySelectorAll('#seg b').forEach(b => b.classList.toggle('on', b.dataset.v === v));
+  if (save){ viewPref = v; store.set('view', v); }
+  render(cur);
+}
+const autoView = () => window.innerWidth <= 940 ? 'm' : 'd';
+
+async function initView(){
+  if (Math.min(screen.width, screen.height) <= 500)
+    document.documentElement.classList.add('phone');
+  viewPref = await store.get('view');
+  setView(viewPref || autoView(), false);
+  document.querySelectorAll('#seg b').forEach(b =>
+    b.addEventListener('click', () => setView(b.dataset.v, true)));
+  let t; window.addEventListener('resize', () => {
+    if (viewPref) return;
+    clearTimeout(t); t = setTimeout(() => {
+      const v = autoView();
+      if (v !== document.body.className) setView(v, false);
+    }, 250);
+  });
+}
+
+/* ── 啟動 ───────────────────────────────────────── */
+document.documentElement.setAttribute('data-theme', isDark() ? 'dark' : 'light');
+
+(async () => {
+  const saved = await store.get('todos');
+  if (saved) D.todos.forEach(t => { if (saved.includes(t.id)) t.done = true; });
+  paintStatic();
+  paintTodos();
+  paintClock();
+  paintSpend();
+  await initView();
+
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    try { await navigator.serviceWorker.register('./sw.js'); } catch (e) {}
+  }
+})();
+</script>
