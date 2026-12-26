@@ -1099,6 +1099,32 @@ html.phone body.d .seg{ transform:scale(2.6); transform-origin:100% 100%; }
 <script>
 /* ═══ 引擎 — 內容全部來自最上方的 TRIP-DATA ═══ */
 const D = JSON.parse(document.getElementById('TRIP-DATA').textContent);
+/* ── 用餐文化提醒：疊在 TRIP-DATA 上面，解鎖後也會再套一次 ── */
+const CULTURE = [["12/26", "Zirkelwirt", ["文化 · 點餐：想好了就把菜單闔上放桌上，店員看到會過來，不用舉手", "文化 · 結帳：說 Zahlen, bitte，店員來桌邊收，不用走去櫃台", "文化 · 小費：加 5–10% 湊整數，刷卡前直接說總額"]],
+  ["12/26", "咖啡館休息", ["文化 · 咖啡館：點一杯可以坐很久，沒人會趕。帳單要自己開口要"]],
+  ["12/26", "IRODION", ["文化 · 點餐：一樣，菜單闔上就代表要點了", "文化 · 結帳：Zahlen, bitte。會問一起還是分開付，說 Zusammen（一起）"]],
+  ["12/27", "Zum Bader", ["文化 · 打招呼：進門說 Grüß Gott，離開說 Auf Wiedersehen", "文化 · 點餐：菜單闔上等店員來"]],
+  ["12/27", "Bräugasthof", ["文化 · 付現小費：給錢時直接說含小費的總額。剛好不用找就說 Stimmt so"]],
+  ["12/28", "Měšťák", ["文化 · 換捷克語：進門 Dobrý den（你好），謝謝 Děkuji", "文化 · 結帳：說 Zaplatím, prosím，在桌邊付", "文化 · 小費：約 10% 或湊整數，付錢時直接說總額"]],
+  ["12/28", "Šatlava", ["文化 · 點餐：菜單闔上等店員來", "文化 · 記帳紙條：桌上如果放一張畫線的小紙，是帳單，不要丟、不要亂寫"]],
+  ["12/29", "晚餐 · Můstek", ["文化 · 啤酒：杯子快空時可能會直接送新的。不要了就把杯墊蓋在杯子上"]],
+  ["12/30", "Lokál", ["文化 · 啤酒：喝完會自動續杯，要算錢。不要了就把杯墊蓋在杯子上", "文化 · 記帳紙條：桌上那張畫線的紙是帳單，結帳要用，不要丟", "文化 · 結帳：Zaplatím, prosím，小費約 10%"]],
+  ["12/31", "Café Savoy", ["文化 · 點餐：菜單闔上等店員來。結帳說 Zaplatím, prosím"]],
+  ["12/31", "Deer", ["文化 · 小費：帳單已經加 12.5% 服務費，不用再給"]],
+  ["1/1", "U Pivrnce", ["文化 · 啤酒：不要續杯就把杯墊蓋在杯子上"]],
+  ["1/1", "新年音樂會", ["文化 · 鼓掌：樂章中間的停頓先不要拍手，等全場拍了再跟著拍"]],
+  ["1/1", "U Kalendů", ["文化 · 小費：先看帳單有沒有寫服務費，沒有就加約 10%"]]];
+function applyCulture(){
+  CULTURE.forEach(([date, key, notes]) => {
+    const day = D.days.find(x => x.date === date);
+    const s = day && day.stops.find(x => x.label.includes(key));
+    if (!s) return;
+    const old = Array.isArray(s.note) ? s.note : s.note ? [s.note] : [];
+    s.note = [...old, ...notes.filter(n => !old.includes(n))];
+  });
+  D.meta.updated = '2026-12-26 · 加上用餐文化提醒';
+}
+applyCulture();
 
 const MOVE = { walk:'步行', metro:'地鐵', tram:'電車', train:'火車', bus:'巴士', cbus:'公車',
   van:'小巴', ferry:'渡船', funi:'纜車', plane:'飛機', wait:'等候', taxi:'計程車' };
@@ -1771,6 +1797,7 @@ async function unlockWith(pw){
   const F = JSON.parse(new TextDecoder().decode(pt));
   const done = new Set(D.todos.filter(t => t.done).map(t => t.id));
   Object.keys(F).forEach(k => { D[k] = F[k]; });
+  applyCulture();
   D.todos.forEach(t => { if (done.has(t.id)) t.done = true; });
   paintStatic(); paintTodos(); paintSpend(); render(cur);
 }
