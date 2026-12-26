@@ -46,6 +46,20 @@ self.addEventListener('fetch', e => {
     return;
   }
 
+  /* 景點照片：快取優先，只存成功載入的 */
+  if (url.hostname === 'upload.wikimedia.org') {
+    e.respondWith(
+      caches.match(req).then(hit => hit || fetch(req).then(r => {
+        if (r && r.ok) {
+          const copy = r.clone();
+          caches.open(CACHE).then(c => c.put(req, copy)).catch(() => {});
+        }
+        return r;
+      }))
+    );
+    return;
+  }
+
   /* 圖磚與函式庫：快取優先，順手存起來 */
   if (TILE_HOSTS.some(h => url.hostname.endsWith(h))) {
     e.respondWith(
