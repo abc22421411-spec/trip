@@ -47,7 +47,7 @@ self.addEventListener('fetch', e => {
   }
 
   /* 景點照片：快取優先，只存成功載入的 */
-  if (url.hostname === 'upload.wikimedia.org') {
+  if (url.origin === self.location.origin && url.pathname.includes('/p/')) {
     e.respondWith(
       caches.match(req).then(hit => hit || fetch(req).then(r => {
         if (r && r.ok) {
